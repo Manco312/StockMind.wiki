@@ -25,6 +25,27 @@ La situación descrita exige el desarrollo de una aplicación web que permita ge
 
 ### Glosario de términos
 
+- **Tienda de barrio:** Pequeño establecimiento comercial ubicado en zonas residenciales que vende productos de consumo diario. En este contexto, representa el 80% de los clientes de la distribuidora.
+
+- **Distribuidora:** Empresa que se encarga de abastecer a las tiendas de barrio con productos para su reventa. En este caso, tiene una relación directa y recurrente con los tenderos.
+
+- **Inventario:** Conjunto de productos que una tienda tiene disponibles para la venta. Aquí se refiere al control de las cantidades y disponibilidad de productos dentro de la tienda.
+
+- **Desabastecimiento:** Situación en la que un producto no está disponible en la tienda cuando un cliente desea adquirirlo. Es una de las consecuencias principales de la falta de control de inventario.
+
+- **Productos de alta rotación:** Bienes que se venden con mucha frecuencia y en grandes cantidades. En este contexto, se mencionan productos como gaseosas, pan, arroz y snacks.
+
+- **Sobreinventario:** Acumulación innecesaria de productos que no tienen una alta demanda, lo que ocupa espacio, inmoviliza capital y puede derivar en pérdidas.
+
+- **Productos de baja rotación:** Productos que se venden lentamente o con poca frecuencia. Tener demasiados de estos en inventario puede generar ineficiencias.
+
+- **Pedidos incompletos:** Órdenes de compra realizadas por las tiendas a la distribuidora que no incluyen todos los productos necesarios o que presentan cantidades inadecuadas debido a errores en el control de inventario.
+
+- **Oportunidades de venta:** Posibles transacciones que se pierden cuando el cliente no encuentra el producto que busca. La falta de inventario adecuado es la principal causa de estas pérdidas.
+
+- **Gestión informal del inventario:** Manejo del stock sin procedimientos estandarizados ni herramientas digitales, basado en la experiencia o intuición del tendero, lo cual incrementa errores e ineficiencias.
+
+
 ## Determinación de necesidades
 
 ### Requisitos funcionales
