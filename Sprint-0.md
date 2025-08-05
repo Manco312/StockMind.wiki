@@ -10,13 +10,14 @@ La situación descrita exige el desarrollo de una aplicación web que permita ge
 
 ### Personas y roles del proyecto
 
-**Nombre** | **Correo** | **Rol**
-Sofia Isaareth Flores Suárez | sifloress@eafit.edu.co  | Scrum Master
-Juan José Gomez Velez | jjgomezv2@eafit.edu.co  | Tester
-Juan Carlos Citelly Guzmán | jccitellyg@eafit.edu.co  | Arquitecto
-Santiago Gómez Ospina | sgomezo14@eafit.edu.co  | UX
-Isabella Camacho Monsalve | icamachom1@eafit.edu.co  | Desarrolladora
-Santiago Manco Maya | smancom@eafit.edu.co  | Desarrollador
+| **Nombre**                         | **Correo**                    | **Rol**           |
+|-----------------------------------|-------------------------------|-------------------|
+| Sofia Isaareth Flores Suárez      | sifloress@eafit.edu.co        | Scrum Master      |
+| Juan José Gomez Velez             | jjgomezv2@eafit.edu.co        | Tester            |
+| Juan Carlos Citelly Guzmán        | jccitellyg@eafit.edu.co       | Arquitecto        |
+| Santiago Gómez Ospina             | sgomezo14@eafit.edu.co        | UX                |
+| Isabella Camacho Monsalve         | icamachom1@eafit.edu.co       | Desarrolladora    |
+| Santiago Manco Maya               | smancom@eafit.edu.co          | Desarrollador     |
 
 ### Público objetivo y contexto
 
