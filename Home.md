@@ -1,1 +1,1 @@
-Bienvenidos a la StockMind wiki!
+¡Bienvenidos a la StockMind wiki!
