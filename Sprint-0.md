@@ -107,6 +107,8 @@ Para mejor visualización, se puede visualizar el Miro con el siguiente link:
 
 ### Diagrama de componentes del sistema
 
+<img width="1339" height="802" alt="Diagrama de componentes P2 (1)" src="https://github.com/user-attachments/assets/3a6e9a03-b241-4f42-aed5-62315410b401" />
+
 ## Diseño de interfaces
 
 ### Prototipo
