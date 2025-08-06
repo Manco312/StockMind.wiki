@@ -163,7 +163,7 @@ Componente analítico y de inteligencia artificial que se encarga de generar rec
 
 ### Diagrama de componentes del sistema
 
-<img width="1339" height="600" alt="Diagrama de componentes P2 (1)" src="https://github.com/user-attachments/assets/3a6e9a03-b241-4f42-aed5-62315410b401" />
+<img width="1339" height="600" alt="Diagrama de componentes P2 (2)" src="https://github.com/user-attachments/assets/e43e3dd0-9dbe-4c3f-a14d-b39ebbc3456f" />
 
 ## Diseño de interfaces
 
