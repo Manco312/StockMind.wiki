@@ -83,6 +83,7 @@ La siguiente imagen es evidencia del tablero virtual usado para la lluvia de ide
 En esta parte de la sección 2 exploraremos algunas aplicaciones similares a nuestra propuesta de solución, StockMind, sin embargo, reconocemos el factor diferencial con el que cuenta nuestra aplicación respecto a otras soluciones similares encontradas en el mercado.
 
 **1. Odoo Inventory**
+
 **Url Acceso:** https://www.odoo.com/es/app/inventory
 
 Este podría ser la mayor competencia de nuestra solución. Al ser un gestor de inventario bastante completo. Sin embargo, nuestra solución se enfoca en el mercado de las tiendas de barrio; solucionando una problemática puntual de un sector específico.
@@ -99,7 +100,7 @@ StockMind ofrece a comparación de ZohoInventory, una accesibilidad offline a la
 
 <img width="1861" height="923" alt="image" src="https://github.com/user-attachments/assets/273e7cf2-629f-42bd-a40f-1f69ce1400db" />
 
-**3. Inflow Inventory **
+**3. Inflow Inventory**
 
 **Url Acceso:** https://www.inflowinventory.com/
  
