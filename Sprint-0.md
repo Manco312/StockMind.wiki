@@ -228,7 +228,7 @@ Componente analítico y de inteligencia artificial que se encarga de generar rec
 
 **Tecnologías Base del Proyecto**
 
-- Como tecnología principal del proyecto (es decir, con esta se construirán todos los componentes de la aplicación), se tiene a **Next.js**, un Framework que permite un frontend con React y un Backend con manejo de APIs. Se escogió debido a su versatilidad y a que permite crear aplicaciones de tipo PWA, uno de los objetivos del proyecto.
+- Como tecnología principal del proyecto (es decir, con esta se construirán todos los componentes de la aplicación), se tiene a **Next.js**, un Framework que permite un frontend con React y un Backend con manejo de APIs. Se escogió debido a su versatilidad y a que permite crear aplicaciones de tipo PWA, uno de los objetivos del proyecto. Aparte de lo anterior, se usará una Base de Datos SQL en el SGBD MySQL.
 - En específico, en el componente de **Inteligencia** se integrará la **API de OpenAI** para realizar los informes generados con inteligencia artificial.
 
 ### Diagrama de componentes del sistema
