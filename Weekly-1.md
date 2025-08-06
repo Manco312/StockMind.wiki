@@ -1,3 +1,3 @@
-El día 29 de julio del 2025 tomó lugar la primera weekly del equipo de forma virtual, a través de una reunión en Microsoft Teams. En esta, se definieron los roles del equipo y se empezaron a recoger ideas para el proyecto a través de un tablero virtual con la técnica Brainstorm.
+El día 29 de julio del 2025 se llevó a cabo la primera weekly del equipo, realizada de forma virtual mediante una reunión en Microsoft Teams. Durante este primer encuentro, se establecieron los roles principales de los integrantes, definiendo las responsabilidades individuales y asegurando una distribución equitativa de tareas según las fortalezas de cada miembro del equipo.
 
-Gracias a esta reunión se lograron organizar las metodologías y los tiempos de reuniones.
+Asimismo, se dio inicio a la fase de ideación del proyecto utilizando la técnica de Brainstorming a través de un tablero colaborativo virtual. Esta dinámica permitió la participación activa de todos los miembros, fomentando la creatividad. Como resultado, se obtuvieron varias propuestas iniciales que servirán como base para la construcción del proyecto.
