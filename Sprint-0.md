@@ -87,6 +87,10 @@ La siguiente imagen es evidencia del tablero virtual usado para la lluvia de ide
 
 ![Mapping P2](https://github.com/user-attachments/assets/b5668485-6d10-4aa8-b1a0-c00aaafca23a)
 
+Para mejor visualización, se puede visualizar el Miro con el siguiente link:
+
+[https://miro.com/app/board/uXjVJXj7Ibg=/?share_link_id=279514069751](https://miro.com/app/board/uXjVJXj7Ibg=/?share_link_id=279514069751)
+
 ### Backlog
 
 ### Sprint 1 Planning
