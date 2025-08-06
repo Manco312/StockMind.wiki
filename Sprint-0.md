@@ -105,6 +105,63 @@ Para mejor visualización, se puede visualizar el Miro con el siguiente link:
 
 ### Descripción de los componentes
 
+
+
+**1. Inventario**
+
+**Descripción:**  
+Gestiona todas las operaciones relacionadas con productos y existencias.
+
+**Responsabilidades principales:**
+- `registrarProducto`: Registrar nuevos productos.
+- `añadirExistencias`: Añadir stock.
+- `eliminarExistencias`: Retirar stock.
+- `eliminarProductos`: Borrar productos.
+- `mostrarProductos`: Listar productos.
+- `mostrarExistencias`: Mostrar niveles de inventario.
+- `calcularEstadoMonetario`: Calcular valor económico.
+- `notificarBajoStock`: Alertar niveles bajos.
+
+**2. Pedidos**
+
+**Descripción:**  
+Gestiona todo el ciclo de vida de los pedidos.
+
+**Responsabilidades principales:**
+- `envioPedido`: Generar y enviar pedidos.
+- `revisionPedido`: Revisar estado de pedidos.
+- `confirmarLlegada`: Confirmar recepción.
+- `alertasConfirmacion`: Notificaciones de confirmación.
+
+## 🎯 3. Cuentas
+
+**Descripción:**  
+Gestión de cuentas de usuario y autenticación.
+
+**Responsabilidades principales:**
+- `signupAccount`: Registro de usuario.
+- `loginCuenta`: Inicio de sesión.
+- `logoutCuenta`: Cierre de sesión.
+
+---
+
+**4. Inteligencia**
+
+**Descripción:**  
+Componente analítico que genera información y recomendaciones.
+
+**Responsabilidades principales:**
+- `recoleccionDatos`: Obtención de datos de operaciones.
+- `analisisDatosTienda`: Procesamiento de datos de tienda.
+- `analisisDatosDistribuidora`: Procesamiento de datos de distribuidora.
+- `sugerenciasAITienda`: Recomendaciones a la tienda.
+- `sugerenciasAIDistribuidora`: Recomendaciones a la distribuidora.
+
+---
+
+**Tecnologías Base del Proyecto**
+
+
 ### Diagrama de componentes del sistema
 
 <img width="1339" height="600" alt="Diagrama de componentes P2 (1)" src="https://github.com/user-attachments/assets/3a6e9a03-b241-4f42-aed5-62315410b401" />
