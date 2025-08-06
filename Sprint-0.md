@@ -28,6 +28,14 @@ La situación descrita exige el desarrollo de una aplicación web que permita ge
 
 ### Descripción del proceso de interacción
 
+- **Encargado de inventario:**
+
+![WhatsApp Image 2025-08-05 at 10 55 04 PM](https://github.com/user-attachments/assets/0391437d-d883-426e-880f-f90208750ea8)
+
+- **Preventista:**
+
+![WhatsApp Image 2025-08-05 at 10 55 11 PM](https://github.com/user-attachments/assets/4aee6978-1d6a-41da-a007-326d7d373023)
+
 ### Glosario de términos
 
 - **Tienda de barrio:** Pequeño establecimiento comercial ubicado en zonas residenciales que vende productos de consumo diario. En este contexto, representa el 80% de los clientes de la distribuidora.
