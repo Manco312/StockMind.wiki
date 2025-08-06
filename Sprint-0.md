@@ -155,6 +155,8 @@ Este alcance inicial permitirá verificar la propuesta de valor de la app: mejor
 ### Dimensiones del sistema y Requisitos no funcionales
 
 ### Modelado del dominio
+![Blank diagram (1)](https://github.com/user-attachments/assets/0db40c55-caa8-49bd-bd23-58f8db021e32)
+
 
 ### Descripción de los componentes
 
