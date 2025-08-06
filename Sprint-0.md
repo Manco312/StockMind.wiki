@@ -154,6 +154,16 @@ Este alcance inicial permitirá verificar la propuesta de valor de la app: mejor
 
 ### Dimensiones del sistema y Requisitos no funcionales
 
+A continuación se encuentran los Requisitos No Funcionales (RNF) que dan cuenta de las dimensiones del sistema:
+
+* **RNF1:** El sistema debe responder a las solicitudes de los usuarios en un tiempo inferior a 2 segundos en el 95% de los casos.
+* **RNF2:** Las operaciones críticas (como registrar ventas o enviar pedidos) deben completarse en menos de 1 segundo en condiciones normales de carga.
+* **RNF3:** El sistema debe soportar al menos 500 usuarios concurrentes sin degradar el rendimiento.
+* **RNF4:** Debe ser capaz de procesar hasta 50 peticiones por segundo, considerando picos de actividad como eventos de promoción.
+* **RNF5:** La interfaz debe ser intuitiva y permitir realizar las operaciones principales en máximo 6 clics.
+* **RNF6:** El sistema debe estar disponible al menos el 99.5% del tiempo mensual, garantizando alta disponibilidad especialmente durante horas comerciales.
+* **RNF7:** El sistema debe permitir un uso nativo de este, que permita visualizar los elementos guardados hasta el momento de la última conexión a internet a través de estrategias como el uso de la caché.
+
 ### Modelado del dominio
 ![Blank diagram (1)](https://github.com/user-attachments/assets/0db40c55-caa8-49bd-bd23-58f8db021e32)
 
