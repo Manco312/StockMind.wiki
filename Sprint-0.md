@@ -105,7 +105,7 @@ Para mejor visualización, se puede visualizar el Miro con el siguiente link:
 
 ### Descripción de los componentes
 
-
+A continuación se encuentran descritos los distintos componentes de la aplicación, junto con sus responsabilidades principales (que incluyen sus respectivos nombres en el diagrama de componentes de la siguiente sección) y, finalmente, la tecnología a usar en el proyecto.
 
 **1. Inventario**
 
@@ -125,7 +125,7 @@ Gestiona todas las operaciones relacionadas con productos y existencias.
 **2. Pedidos**
 
 **Descripción:**  
-Gestiona todo el ciclo de vida de los pedidos.
+Este componente permite manejar pedidos, su envío, revisión y confirmación.
 
 **Responsabilidades principales:**
 - `envioPedido`: Generar y enviar pedidos.
@@ -133,7 +133,7 @@ Gestiona todo el ciclo de vida de los pedidos.
 - `confirmarLlegada`: Confirmar recepción.
 - `alertasConfirmacion`: Notificaciones de confirmación.
 
-## 🎯 3. Cuentas
+**3. Cuentas**
 
 **Descripción:**  
 Gestión de cuentas de usuario y autenticación.
@@ -148,7 +148,7 @@ Gestión de cuentas de usuario y autenticación.
 **4. Inteligencia**
 
 **Descripción:**  
-Componente analítico que genera información y recomendaciones.
+Componente analítico y de inteligencia artificial que se encarga de generar recomendaciones y un análisis de datos de valor para el negocio.
 
 **Responsabilidades principales:**
 - `recoleccionDatos`: Obtención de datos de operaciones.
@@ -160,6 +160,7 @@ Componente analítico que genera información y recomendaciones.
 ---
 
 **Tecnologías Base del Proyecto**
+
 
 
 ### Diagrama de componentes del sistema
