@@ -21,6 +21,7 @@ La situación descrita exige el desarrollo de una aplicación web que permita ge
 
 ### Público objetivo y contexto
 
+
 ### Descripción del proceso de interacción
 
 ### Glosario de términos
