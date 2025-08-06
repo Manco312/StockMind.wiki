@@ -126,6 +126,19 @@ Para mejor visualización, se puede visualizar el Miro con el siguiente link:
 
 ### Alcance
 
+El MVP de StockMind estará enfocado en ofrecer una solución práctica y efectiva para distribuidores y tenderos, facilitando la gestión de inventario, la visualización de productos, y la comunicación entre ambos roles, dentro de una interfaz web responsive y accesible.
+
+Este primer alcance contempla las funciones esenciales que permiten validar el modelo de negocio y recibir retroalimentación de los usuarios, incluyendo:
+
+- Registro e inicio de sesión de distribuidores y tenderos.
+- Gestión básica de productos e inventario por parte de los distribuidores.
+- Visualización de productos por parte de los tenderos.
+- Búsqueda, filtrado y exploración de productos.
+- Interacción básica entre tenderos y distribuidores mediante solicitudes.
+- Reportes estadísticos entre tiendas y productos.
+
+Este alcance inicial permitirá verificar la propuesta de valor de la app: mejorar la organización del inventario y facilitar la toma de decisiones informadas en pequeños negocios.
+
 ### Dimensiones del sistema y Requisitos no funcionales
 
 ### Modelado del dominio
