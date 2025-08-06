@@ -155,11 +155,10 @@ Componente analítico y de inteligencia artificial que se encarga de generar rec
 - `sugerenciasIATienda`: Recomendaciones a la tienda.
 - `sugerenciasIADistribuidora`: Recomendaciones a la distribuidora.
 
----
-
 **Tecnologías Base del Proyecto**
 
-
+- Como tecnología principal del proyecto (es decir, con esta se construirán todos los componentes de la aplicación), se tiene a **Next.js**, un Framework que permite un frontend con React y un Backend con manejo de APIs. Se escogió debido a su versatilidad y a que permite crear aplicaciones de tipo PWA, uno de los objetivos del proyecto.
+- En específico, en el componente de **Inteligencia** se integrará la **API de OpenAI** para realizar los informes generados con inteligencia artificial.
 
 ### Diagrama de componentes del sistema
 
