@@ -257,5 +257,8 @@ Además, algunos usuarios sugirieron incorporar breves descripciones o ayudas co
 
 En general, el prototipo superó satisfactoriamente las pruebas de usabilidad iniciales, validando tanto el diseño como la propuesta funcional del MVP.
 
-![Imagen de WhatsApp 2025-08-06 a las 13 06 47_3c06482d](https://github.com/user-attachments/assets/1b37d48c-0558-4a8c-ae22-2a92551bf9eb)
-![Imagen de WhatsApp 2025-08-06 a las 13 06 48_a55242ca](https://github.com/user-attachments/assets/325d9151-b1b0-4fbc-95b7-18fe437ba600)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1b37d48c-0558-4a8c-ae22-2a92551bf9eb" alt="Imagen 1" width="220"/>
+  <img src="https://github.com/user-attachments/assets/325d9151-b1b0-4fbc-95b7-18fe437ba600" alt="Imagen 2" width="220"/>
+</p>
+
