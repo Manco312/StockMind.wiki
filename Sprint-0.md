@@ -139,7 +139,7 @@ El link del Backlog del producto es el siguiente:
 
 ### Sprint 1 Planning
 
-Cada historia de usuario dentro del Backlog cuenta con los items pedidos: una lista de tareas y unos criterios de aceptación (ambos en su descripción), estimación del esfuerzo (con la técnica t-shirt sizing), un sprint asignado y uno o más responsables.
+Cada historia de usuario dentro del Backlog cuenta con los items pedidos: una lista de tareas y unos criterios de aceptación (ambos en su descripción), estimación del esfuerzo (con la técnica t-shirt sizing con una talla como, por ejemplo, S ó M), una épica (según el user story mapping), un sprint asignado y uno o más responsables.
 
 ## Diseño de la Arquitectura
 
