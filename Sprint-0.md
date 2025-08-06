@@ -247,4 +247,12 @@ https://www.figma.com/design/0VEs6UtnajU5XPeKoE9cfX/StockMind?node-id=0-1&t=c9OX
 
 ### Prueba de prototipo
 
-Se hicieron diversas pruebas de usabilidad con diversos usuarios (mayoritariamente estudiantes de la universidad), en las cuales mayoritariamente se destacó el diseño y el fácil acceso a las diferentes secciones/funcionalidades de prototipo, logrando así pasar las pruebas de usabilidad con usuarios que nunca habían tocado el prototipo.
+Se realizaron pruebas de usabilidad con varios usuarios, estudiantes universitarios, quienes interactuaron con el prototipo sin haber recibido instrucciones previas. Estas sesiones permitieron observar comportamientos espontáneos y detectar oportunidades de mejora en la experiencia de usuario.
+
+Durante las pruebas, se destacó positivamente el diseño visual, la organización clara del contenido y la facilidad para acceder a las distintas secciones y funcionalidades del sistema. La navegación resultó intuitiva para los usuarios, lo cual permitió completar las tareas propuestas sin necesidad de asistencia externa.
+
+Uno de los comentarios recurrentes fue la importancia de poder regresar atrás desde cualquier pantalla o sección de la aplicación, funcionalidad que los usuarios valoraron como crítica para no sentirse atrapados o perdidos dentro del flujo de la interfaz. Este hallazgo permitió reforzar el enfoque en una navegación consistente y accesible.
+
+Además, algunos usuarios sugirieron incorporar breves descripciones o ayudas contextuales para ciertas funciones, especialmente aquellas relacionadas con la gestión de inventario, con el fin de mejorar la curva de aprendizaje en los primeros usos.
+
+En general, el prototipo superó satisfactoriamente las pruebas de usabilidad iniciales, validando tanto el diseño como la propuesta funcional del MVP.
