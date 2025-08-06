@@ -50,26 +50,26 @@ La situación descrita exige el desarrollo de una aplicación web que permita ge
 
 ### Requisitos funcionales
 
-**RF1:** El sistema debe permitir el inicio de sesión de los usuarios.
-**RF2:** El sistema debe registrar automáticamente los ingresos y egresos de cada tienda.
-**RF3:** El sistema debe permitir al encargado de inventario seleccionar productos de la distribuidora mediante una lista desplegable para agregar al inventario de su tienda.
-**RF4:** El sistema debe permitir al encargado de inventario modificar el precio de venta de un producto de su tienda.
-**RF5:** El sistema debe permitir visualizar los productos disponibles en una tienda específica.
-**RF6:** El sistema debe generar alertas cuando haya escasez de productos en una tienda.
-**RF7:** El sistema debe realizar análisis de datos del inventario con base en ventas, pérdidas y existencias de productos.
-**RF8:** El sistema debe realizar análisis de datos de los pedidos hechos a la distribuidora.
-**RF9:** El sistema debe permitir al preventista consultar el historial de pedidos realizados por cada tienda, incluyendo fechas, productos solicitados, cantidades y estado del pedido.
-**RF10:** El sistema debe permitir que el preventista registre nuevos usuarios de tipo encargado de inventario.
-**RF11:** El sistema debe permitir al preventista registrar nuevas tiendas de barrio aliadas.
-**RF12:** El sistema debe reducir automáticamente el stock de un producto cuando existencias de este se hayan vencido.
-**RF13:** El sistema debe permitir al preventista realizar operaciones CRUD sobre los productos de la distribuidora.
-**RF14:** El sistema debe permitir al encargado de inventario enviar pedidos de existencias de productos a la distribuidora.
-**RF15:** El sistema debe permitir al preventista aceptar o rechazar los pedidos realizados por las tiendas.
-**RF16:** El sistema debe permitir al encargado de inventario confirmar la llegada de un envío.
-**RF17:** El sistema debe generar reportes de inventario utilizando inteligencia artificial.
-**RF18:** El sistema debe permitir al encargado de inventario especificar la ubicación de las existencias actuales de un producto en la tienda.
-**RF19:** El sistema debe notificar al preventista cuando un pedido ha sido completado.
-**RF20:** El sistema debe generar sugerencias con inteligencia artificial para la distribuidora basadas en los pedidos realizados por las tiendas.
+* **RF1:** El sistema debe permitir el inicio de sesión de los usuarios.
+* **RF2:** El sistema debe registrar automáticamente los ingresos y egresos de cada tienda.
+* **RF3:** El sistema debe permitir al encargado de inventario seleccionar productos de la distribuidora mediante una lista desplegable para agregar al inventario de su tienda.
+* **RF4:** El sistema debe permitir al encargado de inventario modificar el precio de venta de un producto de su tienda.
+* **RF5:** El sistema debe permitir visualizar los productos disponibles en una tienda específica.
+* **RF6:** El sistema debe generar alertas cuando haya escasez de productos en una tienda.
+* **RF7:** El sistema debe realizar análisis de datos del inventario con base en ventas, pérdidas y existencias de productos.
+* **RF8:** El sistema debe realizar análisis de datos de los pedidos hechos a la distribuidora.
+* **RF9:** El sistema debe permitir al preventista consultar el historial de pedidos realizados por cada tienda, incluyendo fechas, productos solicitados, cantidades y estado del pedido.
+* **RF10:** El sistema debe permitir que el preventista registre nuevos usuarios de tipo encargado de inventario.
+* **RF11:** El sistema debe permitir al preventista registrar nuevas tiendas de barrio aliadas.
+* **RF12:** El sistema debe reducir automáticamente el stock de un producto cuando existencias de este se hayan vencido.
+* **RF13:** El sistema debe permitir al preventista realizar operaciones CRUD sobre los productos de la distribuidora.
+* **RF14:** El sistema debe permitir al encargado de inventario enviar pedidos de existencias de productos a la distribuidora.
+* **RF15:** El sistema debe permitir al preventista aceptar o rechazar los pedidos realizados por las tiendas.
+* **RF16:** El sistema debe permitir al encargado de inventario confirmar la llegada de un envío.
+* **RF17:** El sistema debe generar reportes de inventario utilizando inteligencia artificial.
+* **RF18:** El sistema debe permitir al encargado de inventario especificar la ubicación de las existencias actuales de un producto en la tienda.
+* **RF19:** El sistema debe notificar al preventista cuando un pedido ha sido completado.
+* **RF20:** El sistema debe generar sugerencias con inteligencia artificial para la distribuidora basadas en los pedidos realizados por las tiendas.
 
 ### Exploración de antecedentes
 
