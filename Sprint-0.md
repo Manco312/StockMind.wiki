@@ -103,7 +103,7 @@ Este podría ser la mayor competencia de nuestra solución. Al ser un gestor de 
 
 Odoo Inventory es una solución demasiado robusta, que sería accesible para compañías de un tamaño bastante grande; es allí donde StockMind se posiciona como una solución igual de completa, pero enfocada a ser más accesible a negocios de barrio o sin grandes capacidades financieras.
 
-<img width="1865" height="922" alt="image" src="https://github.com/user-attachments/assets/28f2a39c-7dbe-4d06-89b8-c2a1b71f7e43" />
+<img width="1865" height="600" alt="image" src="https://github.com/user-attachments/assets/28f2a39c-7dbe-4d06-89b8-c2a1b71f7e43" />
 
 **2. Zoho Inventory**
 
@@ -111,7 +111,7 @@ Odoo Inventory es una solución demasiado robusta, que sería accesible para com
 
 StockMind ofrece a comparación de ZohoInventory, una accesibilidad offline a la aplicación. Además de esto, complementa las funcionalidades tradicionales de gestión de inventario con herramientas de IA para el análisis de datos y operaciones. Al igual que con el resto, StockMind se enfoca en la distribución y gestión de inventario a tiendas locales.
 
-<img width="1861" height="923" alt="image" src="https://github.com/user-attachments/assets/273e7cf2-629f-42bd-a40f-1f69ce1400db" />
+<img width="1861" height="600" alt="image" src="https://github.com/user-attachments/assets/273e7cf2-629f-42bd-a40f-1f69ce1400db" />
 
 **3. Inflow Inventory**
 
@@ -119,7 +119,7 @@ StockMind ofrece a comparación de ZohoInventory, una accesibilidad offline a la
  
 StockMind a diferencia de inFlow Inventory ofrece un PWA totalmente funcional offline, de modo que tenderos y preventistas nunca pierdan acceso por falta de señal. Además, añade IA que anticipa situaciones de riesgo o desabastecimientos y recomienda acciones a medida. Todo esto en una interfaz intuitiva pensada para tiendas de barrio, facilitando su uso y manteniendo a la distribuidora al tanto de las tiendas a las que vende sus productos. 
 
-<img width="1864" height="924" alt="image" src="https://github.com/user-attachments/assets/267195a1-ef5d-40f1-8e99-78a54efc3948" />
+<img width="1864" height="600" alt="image" src="https://github.com/user-attachments/assets/267195a1-ef5d-40f1-8e99-78a54efc3948" />
 
 ## User Story Mapping y Backlog del Producto
 
