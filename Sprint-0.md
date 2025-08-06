@@ -256,3 +256,6 @@ Uno de los comentarios recurrentes fue la importancia de poder regresar atrás d
 Además, algunos usuarios sugirieron incorporar breves descripciones o ayudas contextuales para ciertas funciones, especialmente aquellas relacionadas con la gestión de inventario, con el fin de mejorar la curva de aprendizaje en los primeros usos.
 
 En general, el prototipo superó satisfactoriamente las pruebas de usabilidad iniciales, validando tanto el diseño como la propuesta funcional del MVP.
+
+![Imagen de WhatsApp 2025-08-06 a las 13 06 47_3c06482d](https://github.com/user-attachments/assets/1b37d48c-0558-4a8c-ae22-2a92551bf9eb)
+![Imagen de WhatsApp 2025-08-06 a las 13 06 48_a55242ca](https://github.com/user-attachments/assets/325d9151-b1b0-4fbc-95b7-18fe437ba600)
