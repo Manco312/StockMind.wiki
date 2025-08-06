@@ -1,0 +1,4 @@
+# StockMind Wiki
+## 🏃‍♂️ Sprints
+
+## 📅 Weeklys
