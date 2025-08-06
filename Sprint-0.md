@@ -85,6 +85,8 @@ La siguiente imagen es evidencia del tablero virtual usado para la lluvia de ide
 
 ### Story Mapping
 
+![Mapping P2](https://github.com/user-attachments/assets/b5668485-6d10-4aa8-b1a0-c00aaafca23a)
+
 ### Backlog
 
 ### Sprint 1 Planning
