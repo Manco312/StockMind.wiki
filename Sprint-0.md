@@ -133,7 +133,13 @@ Para mejor visualización, se puede visualizar el Miro con el siguiente link:
 
 ### Backlog
 
+El link del Backlog del producto es el siguiente:
+
+[https://github.com/users/Manco312/projects/2/views/1](https://github.com/users/Manco312/projects/2/views/1)
+
 ### Sprint 1 Planning
+
+Cada historia de usuario dentro del Backlog cuenta con los items pedidos: una lista de tareas y unos criterios de aceptación (ambos en su descripción), estimación del esfuerzo (con la técnica t-shirt sizing), un sprint asignado y uno o más responsables.
 
 ## Diseño de la Arquitectura
 
