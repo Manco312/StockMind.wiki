@@ -143,8 +143,6 @@ Gestión de cuentas de usuario y autenticación.
 - `loginCuenta`: Inicio de sesión.
 - `logoutCuenta`: Cierre de sesión.
 
----
-
 **4. Inteligencia**
 
 **Descripción:**  
