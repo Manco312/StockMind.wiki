@@ -139,7 +139,7 @@ Este componente permite manejar pedidos, su envío, revisión y confirmación.
 Gestión de cuentas de usuario y autenticación.
 
 **Responsabilidades principales:**
-- `signupAccount`: Registro de usuario.
+- `signupCuenta`: Registro de usuario.
 - `loginCuenta`: Inicio de sesión.
 - `logoutCuenta`: Cierre de sesión.
 
@@ -152,8 +152,8 @@ Componente analítico y de inteligencia artificial que se encarga de generar rec
 - `recoleccionDatos`: Obtención de datos de operaciones.
 - `analisisDatosTienda`: Procesamiento de datos de tienda.
 - `analisisDatosDistribuidora`: Procesamiento de datos de distribuidora.
-- `sugerenciasAITienda`: Recomendaciones a la tienda.
-- `sugerenciasAIDistribuidora`: Recomendaciones a la distribuidora.
+- `sugerenciasIATienda`: Recomendaciones a la tienda.
+- `sugerenciasIADistribuidora`: Recomendaciones a la distribuidora.
 
 ---
 
