@@ -247,5 +247,5 @@ https://www.figma.com/design/0VEs6UtnajU5XPeKoE9cfX/StockMind?node-id=0-1&t=c9OX
 
 ### Prueba de prototipo
 
-Se hicieron diversas pruebas 
+Se hicieron diversas pruebas de usabilidad con diversos usuarios (mayoritariamente estudiantes de la universidad), 
 
