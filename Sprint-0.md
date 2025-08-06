@@ -239,6 +239,12 @@ Componente analítico y de inteligencia artificial que se encarga de generar rec
 
 ### Prototipo
 
+<img width="1117" height="634" alt="image" src="https://github.com/user-attachments/assets/eca0b1b6-4969-4a41-b1d6-ba23b95f6a9e" />
+
+El prototipo completo y su flujo está diseñado en el siguiente figma:
+
+https://www.figma.com/design/0VEs6UtnajU5XPeKoE9cfX/StockMind?node-id=0-1&t=c9OXIkvgPlfNRR2S-1
+
 ### Prueba de prototipo
 
 
