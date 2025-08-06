@@ -71,6 +71,14 @@ La situación descrita exige el desarrollo de una aplicación web que permita ge
 * **RF19:** El sistema debe notificar al preventista cuando un pedido ha sido completado.
 * **RF20:** El sistema debe generar sugerencias con inteligencia artificial para la distribuidora basadas en los pedidos realizados por las tiendas.
 
+Para la elicitación de los anteriores requisitos se utilizó una lluvia de ideas (por medio de un tablero virtual) para definir los requisitos que debía tener el sistema en base a un análisis profundo del problema planteado. Para ello, todos los miembros del equipo estuvieron presentes en la reunión donde se realizó lo anteriormente mencionado, aportando ideas y, finalmente, dando forma a la idea definitiva de la aplicación que se quiere en un futuro.
+
+La siguiente imagen es evidencia de la reunión mencionada:
+<img width="1600" height="794" alt="image" src="https://github.com/user-attachments/assets/2eb408e0-12db-4e20-8587-8b67d5f1e083" />
+
+La siguiente imagen es evidencia del tablero virtual usado para la lluvia de ideas:
+
+
 ### Exploración de antecedentes
 
 ## User Story Mapping y Backlog del Producto
