@@ -77,6 +77,7 @@ La siguiente imagen es evidencia de la reunión mencionada:
 <img width="1600" height="794" alt="image" src="https://github.com/user-attachments/assets/2eb408e0-12db-4e20-8587-8b67d5f1e083" />
 
 La siguiente imagen es evidencia del tablero virtual usado para la lluvia de ideas:
+<img width="1465" height="845" alt="image" src="https://github.com/user-attachments/assets/91724a70-8f1c-41e1-b57c-26b11c964127" />
 
 
 ### Exploración de antecedentes
