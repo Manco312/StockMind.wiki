@@ -21,6 +21,10 @@ La situación descrita exige el desarrollo de una aplicación web que permita ge
 
 ### Público objetivo y contexto
 
+- **Encargado de inventario**: Responsable de controlar el stock de productos en la tienda, registrar ingresos y egresos, y mantener actualizado el inventario.
+- **Preventista**: Vendedor de la distribuidora que visita tiendas para tomar pedidos, ofrecer productos y gestionar promociones.
+
+![WhatsApp Image 2025-08-05 at 10 54 58 PM](https://github.com/user-attachments/assets/3266a39a-5438-43e6-b4cb-9a2cc276bd1c)
 
 ### Descripción del proceso de interacción
 
