@@ -8,4 +8,4 @@
 
 ## 📅 Weeklys
 
-- [Weekly 0](https://github.com/Manco312/StockMind/wiki/Weekly-1)
+- [Weekly 0](https://github.com/Manco312/StockMind/wiki/Weekly-0)
