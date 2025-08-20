@@ -9,3 +9,7 @@
 ## 📅 Weeklys
 
 - [Weekly 0](https://github.com/Manco312/StockMind/wiki/Weekly-0)
+
+## 📅 Flujo de Trabajo
+
+- [Documentación](https://github.com/Manco312/StockMind/wiki/Guía-de-Estilos-y-Flujo-de-Trabajo-en-Next.js)
