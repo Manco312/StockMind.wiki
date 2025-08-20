@@ -1,5 +1,3 @@
-# 📘 Guía de Estilos - Next.js
-
 ## 📂 Estructura de Proyecto
 - Usar la estructura recomendada de **Next.js App Router** (`app/`) cuando sea posible.
 - Componentes en `components/` deben ser **reutilizables** y nombrados en **PascalCase** (`ButtonPrimary.tsx`).
