@@ -1,7 +1,4 @@
 # 📦 StockMind Wiki
-
-- [Home](https://github.com/Manco312/StockMind/wiki)
-
 ## 🏃‍♂️ Sprints
 
 - [Sprint 0 - Definición del Producto](https://github.com/Manco312/StockMind/wiki/Sprint-0)
