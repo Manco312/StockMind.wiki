@@ -12,4 +12,4 @@
 
 ## 📅 Flujo de Trabajo
 
-- [Documentación](https://github.com/Manco312/StockMind/wiki/Guía-de-Estilos-y-Flujo-de-Trabajo-en-Next.js)
+- [Guía de Estilos y Flujo de Trabajo en Next.js](https://github.com/Manco312/StockMind/wiki/Guía-de-Estilos-y-Flujo-de-Trabajo-en-Next.js)
