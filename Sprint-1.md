@@ -29,6 +29,12 @@
 
 ### Investigación del Mercado
 
+La investigación de mercado de Stockmind se enfocó en el sector de tiendas de barrio y distribuidoras de productos de alto consumo en Colombia. De acuerdo con cifras de la Asociación Nacional de Industriales (ANDI, 2023), las tiendas de barrio representan cerca del 48% de las ventas de consumo masivo en el país, lo que las convierte en un canal estratégico para la distribución.
+
+Asimismo, un estudio de Kantar (2022) señala que más del 70% de los hogares colombianos realizan compras frecuentes en tiendas de barrio, lo que evidencia la relevancia de este canal en la vida cotidiana de los consumidores. Sin embargo, la investigación identificó que estos negocios presentan limitaciones en el control de inventario y digitalización, generando pérdidas por desabastecimiento y sobrestock.
+
+Estas fuentes demuestran que existe una necesidad latente de herramientas tecnológicas que apoyen la gestión de inventarios y fortalezcan la relación entre tiendas y distribuidoras, lo que confirma la oportunidad de mercado para Stockmind.
+
 ### Segmentación del Mercado
 
 StockMind ha identificado con precisión tres segmentos principales dentro del ecosistema del comercio minorista en Medellín: tenderos tradicionales, tenderos modernos y distribuidores en crecimiento.
