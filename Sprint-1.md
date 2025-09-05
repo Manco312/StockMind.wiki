@@ -35,6 +35,11 @@ Asimismo, un estudio de Kantar (2022) señala que más del 70% de los hogares co
 
 Estas fuentes demuestran que existe una necesidad latente de herramientas tecnológicas que apoyen la gestión de inventarios y fortalezcan la relación entre tiendas y distribuidoras, lo que confirma la oportunidad de mercado para Stockmind.
 
+**Referencias:**
+Asociación Nacional de Empresarios de Colombia (ANDI). (2023). Boletín 32 – 2023 [Informe]. Asociación Nacional de Empresarios de Colombia. https://www.andi.com.co/Uploads/BOLET%C3%8DN%2032%20-%202023_638374773431482989.pdf
+
+García, J. (2022, 12 de abril). Todos los hogares en Colombia siguen visitando las tiendas de barrio. Kantar. [https://www.kantar.com/latin-america/inspiracion/retail/2022-co-todos-los-hogares-siguen-visitando-tiendas-de-barrio](https://www.kantar.com/latin-america/inspiracion/retail/2022-co-todos-los-hogares-siguen-visitando-tiendas-de-barrio)
+
 ### Segmentación del Mercado
 
 StockMind ha identificado con precisión tres segmentos principales dentro del ecosistema del comercio minorista en Medellín: tenderos tradicionales, tenderos modernos y distribuidores en crecimiento.
