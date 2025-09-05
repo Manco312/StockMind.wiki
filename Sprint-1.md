@@ -31,7 +31,17 @@
 
 ### Segmentación del Mercado
 
+StockMind ha identificado con precisión tres segmentos principales dentro del ecosistema del comercio minorista en Medellín: tenderos tradicionales, tenderos modernos y distribuidores en crecimiento.
+
+* Tendero Tradicional: Necesita una herramienta sencilla para controlar su inventario, reducir pérdidas por caducidad y mejorar la comunicación con distribuidores.
+* Tendero Moderno: Busca optimizar procesos administrativos, integrar la tecnología en su negocio y tomar decisiones basadas en datos.
+* Distribuidor en Crecimiento: Requiere visibilidad en tiempo real de inventarios de clientes, mayor eficiencia logística y fortalecimiento de relaciones comerciales.
+
 ### Clientes Objetivo
+
+Los clientes objetivo de Stockmind son principalmente las tiendas de barrio y las distribuidoras de productos de alto consumo. Los usuarios directos de la aplicación son los encargados de inventario de las tiendas y los preventistas de las distribuidoras.
+
+Un insight clave es que estos usuarios suelen enfrentar dificultades en el control de inventario, lo que genera pérdidas por desabastecimiento o sobrestock. Además, buscan herramientas simples y rápidas, ya que disponen de poco tiempo para procesos administrativos y valoran soluciones que optimicen la reposición de productos y les permitan tomar decisiones con datos confiables en tiempo real.
 
 ### Análisis de Competencia
 
