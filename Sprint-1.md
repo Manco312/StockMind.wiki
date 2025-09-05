@@ -45,7 +45,7 @@ Un insight clave es que estos usuarios suelen enfrentar dificultades en el contr
 
 ### Análisis de Competencia
 
-En esta parte de la sección 3 exploraremos algunas aplicaciones similares a nuestra propuesta de solución, StockMind, sin embargo, reconocemos el factor diferencial con el que cuenta nuestra aplicación respecto a otras soluciones similares encontradas en el mercado.
+En esta parte de la sección 3 exploraremos algunas aplicaciones similares que cuentan como competencia de nuestra propuesta de solución, StockMind, sin embargo, reconocemos el factor diferencial con el que cuenta nuestra aplicación respecto a otras soluciones similares encontradas en el mercado.
 
 **1. Odoo Inventory**
 
