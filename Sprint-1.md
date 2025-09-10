@@ -147,7 +147,29 @@ Resultado esperado | Redirección exitosa a home page del usuario autenticado.
 Resultado real | Redirección exitosa a home page del usuario autenticado.
 Estado | Aprobado
 
+Aspecto | Criterios
+-- | --
+ID | H.U 1
+Función probada | LoginPage()
+Descripción | Verificar login exitoso con credenciales válidas para el rol de Distribuidor
+Entradas | Usuario: ana@sales.com Contraseña: 123456
+Resultado esperado | Redirección exitosa a home page del usuario autenticado.
+Resultado real | Redirección exitosa a home page del usuario autenticado.
+Estado | Aprobado
 
+# H.U 2 - Como encargado de inventario, quiero seleccionar productos de la distribuidora desde una lista desplegable para agregarlos al inventario de mi tienda.
+
+En esta prueba ingresamos al módulo de Productos, y verificamos que está la opción de agregar productos a la tienda correspondiente. Al ingresar a esta, nos permita ver la lista de productos que ofrece la distribuidora y seleccionar los que deseemos agregar. Al confirmar la selección, los productos ahora deberían aparecer en el listado de productos que ofrece la tienda.
+
+Aspecto | Criterios
+-- | --
+ID | H.U 2
+Función probada | AddProductClient()
+Descripción | Verificar adición de productos disponibles en la distribuidora a los productos que ofrece la tienda correspondiente.
+Entradas | Selección de productos que se desea añadir al catálogo de la tienda.
+Resultado esperado | Adición exitosa al catálogo de productos de la tienda.
+Resultado real | Adición exitosa al catálogo de productos de la tienda.
+Estado | Aprobado
 
 
 
