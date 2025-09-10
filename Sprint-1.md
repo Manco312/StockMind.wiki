@@ -171,7 +171,7 @@ Resultado esperado | Adición exitosa al catálogo de productos de la tienda.
 Resultado real | Adición exitosa al catálogo de productos de la tienda.
 Estado | Aprobado
 
-### H.U 7: Como encargado de inventario, quiero que el sistema realice análisis de datos del inventario de mi tienda basados en ventas, pérdidas y existencias para tomar decisiones informadas.
+### H.U 7 - Como encargado de inventario, quiero que el sistema realice análisis de datos del inventario de mi tienda basados en ventas, pérdidas y existencias para tomar decisiones informadas.
 
 En esta prueba ingresamos al módulo Estadísticas y verificamos que el sistema agregue y procese correctamente los datos históricos (ventas, pedidos y pérdidas, etc...) para presentar métricas y visualizaciones útiles. Al abrir el módulo debe permitirse seleccionar rango de fechas y realizar filtros.
 
@@ -186,4 +186,18 @@ Resultado real | Presencia de estadísticas, métricas y opciones de filtrado.
 Estado | Aprobado
 Notas | Probar cuando existan más funcionalidades que las estadísticas se actualicen correctamente.
 
+### H.U 6 - Como encargado de inventario, quiero recibir alertas cuando haya escasez de productos para hacer los pedidos a tiempo.
+
+En esta prueba ingresamos a la opción de Alertas del módulo de Productos y validamos que el sistema detecte correctamente niveles de stock por debajo del umbral configurado y presente las alertas al encargado correspondiente. Al detectar escasez (stock ≤ umbral), debe crearse una alerta en la plataforma y mostrar información relacionada: producto, cantidad disponible, etc...
+
+Aspecto | Criterios
+-- | --
+ID | H.U 6
+Componente probado | StockMind\src\app\api\inventory\alerts\route.ts
+Descripción | Verificar la presencia de alertas en los productos con Stock inferior al umbral establecido.
+Entradas | Stock de los productos almacenados en la tienda correspondiente.
+Resultado esperado | Alerta de bajo stock de los productos con unidades disponibles inferiores al umbral configurado.
+Resultado real | Alerta de bajo stock de los productos con unidades disponibles inferiores al umbral configurado.
+Estado | Aprobado
+Notas | Probar cuando existan más funcionalidades de manipulación de stock, que las alertas continúen funcionando correctamente como ahora.
 
