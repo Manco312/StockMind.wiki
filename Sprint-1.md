@@ -255,7 +255,7 @@ En esta prueba ingresamos al módulo Productos y validamos que el encargado pued
 Aspecto | Criterios
 -- | --
 ID | H.U 5
-Componente probado | 
+Componente probado | src\app\inventory\store\InventoryStoreClient.tsx
 Descripción | Verificar la presencia del listado de productos en el catálogo de la tienda correspondiente
 Entradas | Productos almacenados en BBDD que pertenecen a la tienda correspondiente
 Resultado esperado | Listado completo de productos en la tienda
