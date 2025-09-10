@@ -201,3 +201,17 @@ Resultado real | Alerta de bajo stock de los productos con unidades disponibles 
 Estado | Aprobado
 Notas | Probar cuando existan más funcionalidades de manipulación de stock, que las alertas continúen funcionando correctamente como ahora.
 
+
+### H.U 5 - Como encargado de inventario, quiero ver todos los productos disponibles en mi tienda para gestionarlos adecuadamente.
+
+En esta prueba ingresamos al módulo Productos y validamos que el encargado pueda ver el catálogo completo de productos disponibles en su tienda con la información necesaria para gestión: nombre, precio, descripción.
+
+Aspecto | Criterios
+-- | --
+ID | H.U 5
+Componente probado | 
+Descripción | Verificar la presencia del listado de productos disponibles en el catálogo de la
+Entradas | 
+Resultado esperado | 
+Resultado real | 
+Estado | Aprobado
