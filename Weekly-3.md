@@ -1,1 +1,3 @@
-Weekly 3
+El día 27 de agosto tuvimos una reunión presencial para aclarar las dudas que habían surgido respecto a los requisitos asignados dentro del proyecto. En esta, cada integrante tuvo la oportunidad de exponer sus inquietudes, lo que permitió generar un espacio colaborativo para la resolución de dificultades en equipo.
+
+Además de discutir los requisitos, también se dedicó un tiempo importante a revisar y resolver dudas relacionadas con el código, con el fin de asegurar que todos los miembros del equipo comprendieran el funcionamiento y las decisiones técnicas que se estaban tomando. Esta sesión permitió avanzar con mayor claridad en las siguientes etapas del trabajo.
