@@ -107,7 +107,7 @@ Se espera que StockMind, en su versión MVP, se encuentre en la fase de introduc
 
 **Margen Bruto Estimado:** El margen bruto estimado es el porcentaje de ingresos por ventas que una empresa espera después de deducir los costos directos de producción de bienes/servicios vendidos, sin incluir los gastos operativos indirectos. Para este nos basamos en el modelo SaaS (Software as a Service), que permite escalar el negocio con costos marginales relativamente bajos una vez desarrollada la plataforma. Los costos principales son el desarrollo, el soporte técnico y el marketing. La estrategia de precios busca un equilibrio entre la accesibilidad para los pequeños negocios y la rentabilidad para la empresa
 
-## Sección 5. Implementación
+## Implementación
 
 | **Aspecto**            | **Criterios**                                                                                                  |
 |-------------------------|---------------------------------------------------------------------------------------------------------------|
