@@ -256,8 +256,8 @@ Aspecto | Criterios
 -- | --
 ID | H.U 5
 Componente probado | 
-Descripción | Verificar la presencia del listado de productos disponibles en el catálogo de la
-Entradas | 
-Resultado esperado | 
-Resultado real | 
+Descripción | Verificar la presencia del listado de productos en el catálogo de la tienda correspondiente
+Entradas | Productos almacenados en BBDD que pertenecen a la tienda correspondiente
+Resultado esperado | Listado completo de productos en la tienda
+Resultado real | Listado completo de productos en la tienda, con su información y acciones como edición del valor sugerido
 Estado | Aprobado
