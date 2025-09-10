@@ -107,6 +107,13 @@ Se espera que StockMind, en su versión MVP, se encuentre en la fase de introduc
 
 **Margen Bruto Estimado:** El margen bruto estimado es el porcentaje de ingresos por ventas que una empresa espera después de deducir los costos directos de producción de bienes/servicios vendidos, sin incluir los gastos operativos indirectos. Para este nos basamos en el modelo SaaS (Software as a Service), que permite escalar el negocio con costos marginales relativamente bajos una vez desarrollada la plataforma. Los costos principales son el desarrollo, el soporte técnico y el marketing. La estrategia de precios busca un equilibrio entre la accesibilidad para los pequeños negocios y la rentabilidad para la empresa
 
+## Sección 5. Implementación
+
+| **Aspecto**            | **Criterios**                                                                                                  |
+|-------------------------|---------------------------------------------------------------------------------------------------------------|
+| **Cronograma**          | - **Semana 1-4**: Sprint 0 - Análisis de requerimientos y diseño de arquitectura (Next.js, PWA, BD y APIs).<br> - **Semana 4-9**: Sprint 1 - Desarrollo de MVP funcional con gestion básica de inventario.<br> - **Semana 9-13**: Sprint 2 - Implementación de reportes automatizados y notificaciones.<br> - **Semana 13-16**: Sprint 3 - Optimización PWA y pruebas en escenarios offline.<br> - **Semana 17**: Pruebas finales, documentación y despliegue en producción.<br><br>✅ Plazos realistas y acordes a la complejidad. |
+| **Hitos Clave**         | - **Semana 9**: Prototipo funcional con gestión básica de inventario.<br> - **Semana 13**: Reportes automatizados y sistema de notificaciones.<br> - **Semana 16**: Validación PWA y funcionamiento en baja conectividad.<br> - **Semana 17**: Despliegue en producción.<br><br>✅ Hitos medibles y alcanzables. |
+| **Recursos Necesarios** | - **Humanos**: 1 desarrollador full-stack (Next.js + PWA), 1 especialista UX/UI, 1 QA tester.<br> - **Tecnológicos**: Servidor en la nube (Vercel/AWS), base de datos PostgreSQL, CI/CD (GitHub Actions).<br><br>✅ Cada recurso está justificado para garantizar escalabilidad, confiabilidad y usabilidad. |
 
 ## Pruebas
 
