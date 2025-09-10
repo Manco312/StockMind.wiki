@@ -133,7 +133,7 @@ Se espera que StockMind, en su versión MVP, se encuentre en la fase de introduc
 Comenzamos las pruebas funcionales de la aplicación, con la realización de pruebas unitarias para las historias de usuario definidas en el backlog del proyecto; probando así la correcta ejecución de las funcionalidades definidas para este sprint, teniendo en cuenta los criterios de validación definidos que pueden ser visualizados en el detalle de cada HU en el backlog del proyecto.
 Como constancia se deja un resumen por cada prueba realizada.
 
-# H.U 1 - Como usuario, quiero poder iniciar sesión en el sistema para acceder a las funcionalidades según mi rol.
+### H.U 1 - Como usuario, quiero poder iniciar sesión en el sistema para acceder a las funcionalidades según mi rol.
 
 Para la prueba de esta historia de usuario ingresamos con un credenciales válidas, tanto para encargado de inventario, como para distribuidores; esperando un resultado de autenticación exitosa y redirección al home correspondiente al rol del usuario y su información. Verificamos también que al ingresar credenciales inválidas no permite el ingreso e indica el problema al usuario.
 
@@ -157,7 +157,7 @@ Resultado esperado | Redirección exitosa a home page del usuario autenticado.
 Resultado real | Redirección exitosa a home page del usuario autenticado.
 Estado | Aprobado
 
-# H.U 2 - Como encargado de inventario, quiero seleccionar productos de la distribuidora desde una lista desplegable para agregarlos al inventario de mi tienda.
+### H.U 2 - Como encargado de inventario, quiero seleccionar productos de la distribuidora desde una lista desplegable para agregarlos al inventario de mi tienda.
 
 En esta prueba ingresamos al módulo de Productos, y verificamos que está la opción de agregar productos a la tienda correspondiente. Al ingresar a esta, nos permita ver la lista de productos que ofrece la distribuidora y seleccionar los que deseemos agregar. Al confirmar la selección, los productos ahora deberían aparecer en el listado de productos que ofrece la tienda.
 
