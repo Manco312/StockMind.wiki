@@ -20,10 +20,24 @@
 
 ### Historia y Antecedentes
 
+La historia es importante porque muestra cómo ha evolucionado la necesidad del negocio y cuáles han sido los puntos clave para tomar decisiones.
+El primer gran hito es reconocer que el mercado principal son las tiendas de barrio, que representan la mayoría de los clientes de la distribuidora. A partir de ahí, surge el segundo hito: identificar que la gestión manual de inventarios está generando desabastecimientos, pérdida de ventas y clientes insatisfechos.
+
+El tercer hito es cuando se mide el impacto económico real: entre $200.000 y $500.000 COP mensuales perdidos por cada tienda. Esa cifra convierte un problema cotidiano en un desafío estratégico para el negocio. El cuarto hito: darse cuenta de que las capacitaciones no bastan, porque la raíz del problema no es la falta de conocimiento, sino la ausencia de herramientas adecuadas.
+
+El quinto hito es: definir una solución tecnológica en forma de aplicación web progresiva, capaz de ofrecer reportes, analíticas y alertas que anticipen los desabastecimientos. Y finalmente, el sexto hito: garantizar que esta herramienta funcione incluso sin internet, una decisión clave para que sea realmente útil en el día a día de las tiendas de barrio.
+
+En conjunto, estos hitos cuentan la historia de un problema que se volvió oportunidad: pasar de la informalidad en la gestión de inventarios a una solución tecnológica que no solo reduce pérdidas, sino que también fortalece la relación entre la distribuidora y sus clientes.
+
 ### Misión y Visión
+
+La dirección de StockMind a largo plazo es convertirse en el aliado digital más confiable de tenderos y distribuidores en Medellín y, progresivamente, en toda Latinoamérica. La meta es empezar consolidando la plataforma en el mercado local, ajustando el producto con base en la experiencia real de los usuarios y ganando su confianza. Luego, crecer hacia otras ciudades del país, fortaleciendo la app con más funciones como analítica avanzada, integración con pagos y una versión móvil nativa que facilite su uso diario. Finalmente, dar el salto a mercados internacionales con realidades similares, expandiendo StockMind hasta transformarlo en un ecosistema que conecte tenderos, distribuidores y servicios complementarios como logística o marketplace. La propuesta de valor que guía este camino es clara: ofrecer a los pequeños negocios una herramienta accesible, simple y confiable que funciona incluso sin internet, y que, gracias a la inteligencia artificial, les ayuda a anticipar la demanda, reducir pérdidas y fortalecer sus relaciones comerciales, convirtiendo la gestión de inventarios en una oportunidad de crecimiento y rentabilidad sostenida.
 
 ### Valores
 
+En StockMind los valores se materializan en la forma en que la empresa concibe su propuesta y estructura su operación. La accesibilidad se refleja en el desarrollo de una plataforma PWA con funcionalidad offline, adaptada a la realidad de los tenderos que enfrentan limitaciones de conectividad y recursos tecnológicos. La innovación se concreta en la integración de inteligencia artificial y analítica predictiva para anticipar desabastecimientos y optimizar decisiones, aportando un nivel de sofisticación que usualmente no está disponible para pequeños negocios. La confiabilidad se garantiza mediante la prioridad otorgada a la seguridad de los datos, la estabilidad de la plataforma y la implementación de un soporte técnico cercano y eficaz. Finalmente, la cercanía con el cliente se realiza con estrategias de comunicación empática, programas de capacitación y el impulso de comunidades que fortalecen la relación con tenderos y distribuidores.
+
+En conjunto, existe coherencia entre los valores declarados y la operativa del negocio. Los principios de accesibilidad, innovación, confiabilidad y cercanía se encuentran incorporados en la cultura y en las decisiones estratégicas de StockMind, lo que refuerza su propuesta de valor y le otorga credibilidad frente a los desafíos del mercado que busca transformar.
 
 ## Análisis del Mercado
 
