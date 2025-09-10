@@ -130,4 +130,29 @@ Se espera que StockMind, en su versión MVP, se encuentre en la fase de introduc
 | **Recursos Necesarios** | - **Humanos**: 1 desarrollador full-stack (Next.js + PWA), 1 especialista UX/UI, 1 QA tester.<br> - **Tecnológicos**: Servidor en la nube (Vercel/AWS), base de datos PostgreSQL, CI/CD (GitHub Actions), API OpenAI.<br><br>✅ Cada recurso está justificado para garantizar escalabilidad, confiabilidad y usabilidad. |
 
 ## Pruebas
+Comenzamos las pruebas funcionales de la aplicación, con la realización de pruebas unitarias para las historias de usuario definidas en el backlog del proyecto; probando así la correcta ejecución de las funcionalidades definidas para este sprint, teniendo en cuenta los criterios de validación definidos que pueden ser visualizados en el detalle de cada HU en el backlog del proyecto.
+Como constancia se deja un resumen por cada prueba realizada.
+
+# H.U 1 - Como usuario, quiero poder iniciar sesión en el sistema para acceder a las funcionalidades según mi rol.
+
+Para la prueba de esta historia de usuario ingresamos con un credenciales válidas, tanto para encargado de inventario, como para distribuidores; esperando un resultado de autenticación exitosa y redirección al home correspondiente al rol del usuario y su información. Verificamos también que al ingresar credenciales inválidas no permite el ingreso e indica el problema al usuario.
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Campo | Ejemplo
+-- | --
+ID | H.U 1
+Función probada | LoginPage()
+Descripción | Verificar login exitoso con credenciales válidas para el rol de Encargado de inventario
+Entradas | Usuario: manager@esperanza.com, Contraseña: 123456
+Resultado esperado | Redirección exitosa a home page del usuario autenticado.
+Resultado real | Redirección exitosa a home page del usuario autenticado.
+Estado | Aprobado
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+
 
