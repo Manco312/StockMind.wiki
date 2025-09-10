@@ -137,22 +137,17 @@ Como constancia se deja un resumen por cada prueba realizada.
 
 Para la prueba de esta historia de usuario ingresamos con un credenciales válidas, tanto para encargado de inventario, como para distribuidores; esperando un resultado de autenticación exitosa y redirección al home correspondiente al rol del usuario y su información. Verificamos también que al ingresar credenciales inválidas no permite el ingreso e indica el problema al usuario.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Campo | Ejemplo
+Aspecto | Criterios
 -- | --
 ID | H.U 1
 Función probada | LoginPage()
 Descripción | Verificar login exitoso con credenciales válidas para el rol de Encargado de inventario
-Entradas | Usuario: manager@esperanza.com, Contraseña: 123456
+Entradas | Usuario: manager@esperanza.comContraseña: 123456
 Resultado esperado | Redirección exitosa a home page del usuario autenticado.
 Resultado real | Redirección exitosa a home page del usuario autenticado.
 Estado | Aprobado
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+
 
 
 
