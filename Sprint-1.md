@@ -2,18 +2,64 @@
 
 
 ## Resumen ejecutivo
+StockMind es una innovadora solución de software diseñada para transformar la gestión de inventarios en el ecosistema de tiendas de barrio y distribuidoras. Nuestra plataforma, desarrollada como una Aplicación Web Progresiva (PWA), aborda las críticas ineficiencias operativas causadas por métodos manuales, que generan desabastecimientos, pérdidas económicas cuantificables y una ruptura en la cadena de suministro. StockMind se erige como la herramienta inteligente, accesible y conectada que cierra esta brecha, impulsando la productividad y rentabilidad del comercio local.
 
 ### Descripción del Negocio
+StockMind opera bajo un modelo de negocio SaaS (Software como Servicio), ofreciendo una plataforma integral que automatiza el control de stock, optimiza los pedidos y facilita la comunicación entre tenderos y preventistas. Nuestro diferencial radica en una arquitectura que funciona sin conexión a internet, garantizando operatividad continua en entornos con infraestructura limitada. La propuesta de valor se complementa con analíticas predictivas impulsadas por Inteligencia Artificial, que anticipan desabastecimientos y recomiendan acciones para maximizar la rotación de productos. El modelo de ingresos se basa en una suscripción freemium escalable, diseñada para ser financiera y técnicamente accesible para pequeños negocios.
 
 ### Fundadores / Equipo de Gestión
+El proyecto es desarrollado por un equipo multidisciplinario de la Universidad EAFIT, estructurado bajo metodologías ágiles para garantizar excelencia técnica y una entrega eficiente. El equipo está compuesto por:
+
+- Sofia Isaareth Flores Suárez - Scrum Master
+- Juan José Gomez Velez - Tester
+- Juan Carlos Citelly Guzmán - Arquitecto de Software
+- Santiago Gómez Ospina - Diseñador UX/UI
+- Isabella Camacho Monsalve - Desarrolladora
+- Santiago Manco Maya - Desarrollador
+
+Este colectivo combina expertise en desarrollo, experiencia de usuario, garantía de calidad y gestión de proyectos para materializar una solución robusta y centrada en el usuario.
 
 ### Productos / Servicios
+Nuestro portafolio central es la plataforma StockMind, que ofrece un conjunto integral de funcionalidades clave:
+
+- Gestión de Inventario en Tiempo Real: Registro automatizado de ingresos, egresos y control de caducidad de productos.
+- Sistema de Pedidos Integrado: Solicitud, aceptación, rechazo y confirmación de recepción de órdenes de compra.
+- Funcionalidad Offline: Operatividad completa sin necesidad de una conexión a internet constante.
+- Analíticas Predictivas con IA: Reportes automatizados que identifican tendencias, predicen la demanda y generan alertas proactivas por bajo stock.
+- Panel de Control para Preventistas: Visualización del inventario de tiendas e historial de pedidos para optimizar visitas y ventas.
+- Comunicación Eficiente: Notificaciones integradas que facilitan la interacción y actualizaciones en tiempo real.
 
 ### Mercado Objetivo
+Nuestro enfoque se centra en dos segmentos clave dentro de la cadena de abastecimiento local en Medellín, que representan un canal estratégico con el 48% de las ventas de consumo masivo en Colombia (ANDI, 2023):
+
+- Encargados de Inventario de tiendas de barrio (~80% de los clientes de una distribuidora), quienes buscan simplificar su operación diaria y reducir pérdidas estimadas entre $200.000 y $500.000 COP mensuales por tienda.
+
+- Preventistas de distribuidoras, quienes requieren herramientas para mejorar la precisión de sus visitas, optimizar sus ventas y fortalecer la relación con los tenderos.
 
 ### Competencia
+El panorama competitivo incluye soluciones robustas como Odoo Inventory, Zoho Inventory e Inflow Inventory. No obstante, StockMind se diferencia sustancialmente mediante:
+
+- Enfoque Específico: Solución especializada para el segmento de tiendas de barrio, a diferencia de las soluciones genéricas para grandes empresas.
+
+- Operatividad Offline: Como PWA, supera la limitante de conectividad que afecta a la mayoría de sus competidores.
+
+- Inteligencia Artificial Integrada: Análisis predictivo y sugerencias automatizadas como un valor central, accesible para pequeños negocios.
+
+- Accesibilidad: Diseñada para ser financiera y técnicamente asequible, con una interfaz intuitiva que minimiza la curva de aprendizaje.
 
 ### Objetivos a Corto y Largo Plazo
+
+Corto Plazo (MVP - Primer Año):
+- Finalizar el desarrollo y lanzamiento exitoso del Producto Mínimo Viable.
+- Validar la propuesta de valor con un piloto controlado, alcanzando una base de 300 clientes y $15,000 USD en ingresos recurrentes mensuales.
+- Establecer alianzas estratégicas con distribuidoras clave en Medellín.
+
+Largo Plazo (5 Años):
+
+- Consolidarse como la plataforma líder de gestión para pymes del sector retail en Colombia.
+- Expandir la funcionalidad con una aplicación móvil nativa, integración con pasarelas de pago y analítica avanzada.
+- Escalar el modelo a otros mercados de Latinoamérica con problemáticas similares.
+- Transformar StockMind en un ecosistema digital que conecte a distribuidoras, tiendas y servicios de logística.
 
 
 ## Descripción del Negocio
