@@ -1,4 +1,4 @@
-El día 13 de agosto tuvimos nuestra primera reunión del Sprint 1. Esta fue una reunión presencial en la que nos repartimos los requisitos a desarrollar para este Spring. Además aclaramos dudas sobre los criterios de aceptación y alcance de los requisitos en general.
+El día 13 de agosto tuvimos nuestra primera reunión del Sprint 1. En esta reunión presencial nos repartimos los requisitos a desarrollar para este Spring. Además aclaramos dudas sobre los criterios de aceptación y alcance de los requisitos en general.
 
 Adjuntamos evidencia fotográfica de la reunión.
 
