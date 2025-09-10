@@ -171,5 +171,19 @@ Resultado esperado | Adición exitosa al catálogo de productos de la tienda.
 Resultado real | Adición exitosa al catálogo de productos de la tienda.
 Estado | Aprobado
 
+### H.U 7: Como encargado de inventario, quiero que el sistema realice análisis de datos del inventario de mi tienda basados en ventas, pérdidas y existencias para tomar decisiones informadas.
+
+En esta prueba ingresamos al módulo Estadísticas y verificamos que el sistema agregue y procese correctamente los datos históricos (ventas, pedidos y pérdidas, etc...) para presentar métricas y visualizaciones útiles. Al abrir el módulo debe permitirse seleccionar rango de fechas y realizar filtros.
+
+Aspecto | Criterios
+-- | --
+ID | H.U 7
+Función probada | generateInsights()
+Descripción | Verificar la presencia de estadísticas respecto a las operaciones de la tienda y su inventario, que sean coherentes y permita su visualización y filtrado.
+Entradas | Información almacenada en la BBDD respecto a los históricos de operaciones.
+Resultado esperado | Presencia de estadísticas, métricas y opciones de filtrado.
+Resultado real | Presencia de estadísticas, métricas y opciones de filtrado.
+Estado | Aprobado
+Notas | Probar cuando existan más funcionalidades que las estadísticas se actualicen correctamente.
 
 
