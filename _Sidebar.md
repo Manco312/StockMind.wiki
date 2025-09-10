@@ -7,6 +7,10 @@
 ## 📅 Weeklys
 
 - [Weekly 0](https://github.com/Manco312/StockMind/wiki/Weekly-0)
+- [Weekly 1](https://github.com/Manco312/StockMind/wiki/Weekly-1)
+- [Weekly 2](https://github.com/Manco312/StockMind/wiki/Weekly-2)
+- [Weekly 3](https://github.com/Manco312/StockMind/wiki/Weekly-3)
+- [Weekly 4](https://github.com/Manco312/StockMind/wiki/Weekly-4)
 
 ## 📅 Flujo de Trabajo
 
