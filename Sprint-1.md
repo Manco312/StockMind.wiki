@@ -198,7 +198,7 @@ Aspecto | Criterios
 ID | H.U 1
 Función probada | LoginPage()
 Descripción | Verificar login exitoso con credenciales válidas para el rol de Distribuidor
-Entradas | Usuario: ana@sales.com Contraseña: 123456
+Entradas | Usuario: ana@sales.com / Contraseña: 123456
 Resultado esperado | Redirección exitosa a home page del usuario autenticado.
 Resultado real | Redirección exitosa a home page del usuario autenticado.
 Estado | Aprobado
