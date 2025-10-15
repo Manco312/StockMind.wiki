@@ -3,6 +3,8 @@
 
 - [Sprint 0 - Definición del Producto](https://github.com/Manco312/StockMind/wiki/Sprint-0)
 - [Sprint 1 - MVP Versión 1](https://github.com/Manco312/StockMind/wiki/Sprint-1)
+- [Sprint 2 -  MVP Versión 2](https://github.com/Manco312/StockMind/wiki/Sprint-2)
+
 
 ## 📅 Weeklys
 
