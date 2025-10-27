@@ -13,6 +13,17 @@
 - [Weekly 2](https://github.com/Manco312/StockMind/wiki/Weekly-2)
 - [Weekly 3](https://github.com/Manco312/StockMind/wiki/Weekly-3)
 - [Weekly 4](https://github.com/Manco312/StockMind/wiki/Weekly-4)
+- [Weekly 5](https://github.com/Manco312/StockMind/wiki/Weekly-5)
+- [Weekly 6](https://github.com/Manco312/StockMind/wiki/Weekly-6)
+- [Weekly 7](https://github.com/Manco312/StockMind/wiki/Weekly-7)
+- [Weekly 8](https://github.com/Manco312/StockMind/wiki/Weekly-8)
+- [Weekly 9](https://github.com/Manco312/StockMind/wiki/Weekly-9)
+- [Weekly 10](https://github.com/Manco312/StockMind/wiki/Weekly-10)
+- [Weekly 11](https://github.com/Manco312/StockMind/wiki/Weekly-11)
+- [Weekly 12](https://github.com/Manco312/StockMind/wiki/Weekly-12)
+- [Weekly 13](https://github.com/Manco312/StockMind/wiki/Weekly-13)
+- [Weekly 14](https://github.com/Manco312/StockMind/wiki/Weekly-14)
+- [Weekly 15](https://github.com/Manco312/StockMind/wiki/Weekly-15)
 
 ## 📅 Flujo de Trabajo
 
