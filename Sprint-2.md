@@ -8,7 +8,7 @@
 
 Presupuesto estimado para el desarrollo de **StockMind** desarrollado en **Next.js** con **Supabase** como base de datos y uso de la **API de OpenAI** previo al lanzamiento comercial.
 
-| **RUBROS** | **FUENTES** | **TOTAL** |
+| **RUBROS** | **FUENTES** | |
 |-----------|:-----------:|----------:|
 | | Inversionistas | Otras fuentes (Fondo de Innovación Universitario) | |
 | **PERSONAL** (desarrollo y diseño - 3 meses) | $4.000.000 | $2.000.000 |
