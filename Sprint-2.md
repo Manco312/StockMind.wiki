@@ -25,6 +25,154 @@ Presupuesto estimado para el desarrollo de **StockMind** desarrollado en **Next.
 
 ### Presupuesto de la operación
 
+## Costos Fijos
+
+Costos que se mantienen independientes del número de productos o clientes, estime su valor operativo mensual.
+
+Para el caso de StockMind, plataforma SaaS de gestión de inventarios, los costos fijos incluyen el personal para el desarrollo y operación, la infraestructura tecnológica (servidores cloud, bases de datos), marketing base, y gastos administrativos.
+
+| Rubro | Descripción | Valor Mensual (COP) |
+|-------|-------------|---------------------|
+| **Personal Operativo** | | |
+| Desarrollador Full-Stack Senior | Mantenimiento y nuevas funcionalidades | $3.500.000 |
+| Diseñador UX/UI (Medio tiempo) | Mejoras de interfaz y experiencia | $1.500.000 |
+| Especialista en IA/ML (Consultoría) | Optimización de algoritmos predictivos | $2.000.000 |
+| Community Manager / Soporte | Atención al cliente y gestión de comunidad | $1.500.000 |
+| **Subtotal Personal** | | **$8.500.000** |
+| | | |
+| **Infraestructura Tecnológica** | | |
+| Hosting Cloud (AWS/Google Cloud) | Servidores, storage y networking | $600.000 |
+| Base de datos (Supabase) | Servicios de base de datos en tiempo real | $300.000 |
+| CDN y servicios de caché | Distribución y optimización de contenido | $100.000 |
+| Certificados SSL y dominio | Seguridad y dominio web | $50.000 |
+| **Subtotal Infraestructura** | | **$1.050.000** |
+| | | |
+| **Marketing Base** | | |
+| Publicidad digital básica | Google Ads, redes sociales | $800.000 |
+| Marketing de contenidos | Blog, tutoriales, material educativo | $300.000 |
+| **Subtotal Marketing** | | **$1.100.000** |
+| | | |
+| **Gastos Administrativos** | | |
+| Coworking/Oficina | Espacio de trabajo compartido | $300.000 |
+| Servicios públicos e internet | Conectividad y servicios básicos | $150.000 |
+| Herramientas de desarrollo | GitHub, Figma, herramientas colaborativas | $150.000 |
+| Asesoría contable y legal | Servicios profesionales mensuales | $250.000 |
+| **Subtotal Administrativo** | | **$850.000** |
+| | | |
+| **TOTAL COSTOS FIJOS MENSUALES** | | **$11.500.000** |
+
+## Costos Variables
+
+Son costos asociados a la cantidad de productos o clientes.
+
+Para StockMind, los costos variables están asociados al número de clientes activos en la plataforma. Hemos optimizado estos costos mediante implementación de caché para API de IA, automatización de soporte con chatbot, y uso eficiente de recursos cloud.
+
+| Rubro | Descripción | Valor por Cliente (COP) |
+|-------|-------------|-------------------------|
+| API de OpenAI (optimizada con caché) | Consultas de IA para análisis predictivo | $4.500 |
+| Almacenamiento incremental | Storage adicional en base de datos | $2.500 |
+| Comunicaciones (SMS/WhatsApp) | Notificaciones y alertas automatizadas | $3.500 |
+| Soporte automatizado | Chatbot IA + soporte humano escalado | $4.000 |
+| Procesamiento de transacciones | Comisiones de pasarelas de pago | $1.500 |
+| **TOTAL VARIABLE POR CLIENTE** | | **$16.000** |
+
+## Tipo de Producto o Servicio a Ofrecer y Valor de Venta por Unidad o Cliente
+
+Informe cuántos productos o servicios espera vender y el costo por unidad o cliente respectivamente.
+
+Para StockMind, ofrecemos una plataforma SaaS con modelo freemium optimizado. Hemos ajustado los precios basándonos en el valor que generamos (reducción de pérdidas por desabastecimiento, optimización de inventarios) y benchmarking competitivo.
+
+| Producto o Servicio | Descripción | Valor por Cliente (COP) |
+|---------------------|-------------|-------------------------|
+| Plan Gratuito (14 días de prueba) | Funcionalidades básicas, período de prueba limitado | $0 |
+| Plan Básico | Hasta 200 productos, alertas básicas, 1 usuario, soporte por chat | $55.000 |
+| Plan Premium | Hasta 500 productos, IA predictiva completa, 3 usuarios, soporte prioritario | $95.000 |
+| Plan Empresarial | Productos ilimitados, usuarios ilimitados, API access, soporte 24/7 | $180.000 |
+| **Valor Promedio Ponderado** | Mix optimizado (20% Gratuito→conversión, 45% Básico, 30% Premium, 5% Empresarial) | **$69.250** |
+
+**Estrategia de conversión:** 
+- 14 días de prueba gratuita para generar engagement
+- Tasa de conversión esperada de gratuito a pago: 35% (después de prueba)
+- Upgrade de Básico a Premium: 15% trimestral
+
+## Proyección en el Primer Año de Operación
+
+En esta sección se hará una proyección del primer año de operación calculando mes a mes, durante 12 meses, la cantidad de productos que espera vender o clientes que espera atender.
+
+Complete la siguiente tabla de acuerdo con las proyecciones realistas del mercado y los costos y ganancias estimados en las anteriores tablas.
+
+### Año 1 - Proyección Mensual
+
+| Concepto | Mes 1 | Mes 2 | Mes 3 | Mes 4 | Mes 5 | Mes 6 | Mes 7 | Mes 8 | Mes 9 | Mes 10 | Mes 11 | Mes 12 |
+|----------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|--------|
+| **Clientes totales estimados** | 40 | 65 | 95 | 130 | 170 | 215 | 265 | 320 | 380 | 445 | 515 | 590 |
+| **Clientes activos pagos** | 32 | 52 | 76 | 104 | 136 | 172 | 212 | 256 | 304 | 356 | 412 | 472 |
+| **Ingresos** | $2.216.000 | $3.601.000 | $5.263.000 | $7.202.000 | $9.418.000 | $11.911.000 | $14.681.000 | $17.728.000 | $21.052.000 | $24.653.000 | $28.531.000 | $32.686.000 |
+| **Costos Variables** | $640.000 | $1.040.000 | $1.520.000 | $2.080.000 | $2.720.000 | $3.440.000 | $4.240.000 | $5.120.000 | $6.080.000 | $7.120.000 | $8.240.000 | $9.440.000 |
+| **Costos Fijos** | $11.500.000 | $11.500.000 | $11.500.000 | $11.500.000 | $11.500.000 | $11.500.000 | $11.500.000 | $11.500.000 | $11.500.000 | $11.500.000 | $11.500.000 | $11.500.000 |
+| **Egresos Totales** | $12.140.000 | $12.540.000 | $13.020.000 | $13.580.000 | $14.220.000 | $14.940.000 | $15.740.000 | $16.620.000 | $17.580.000 | $18.620.000 | $19.740.000 | $20.940.000 |
+| **Resultado Mensual** | -$9.924.000 | -$8.939.000 | -$7.757.000 | -$6.378.000 | -$4.802.000 | -$3.029.000 | -$1.059.000 | $1.108.000 | $3.472.000 | $6.033.000 | $8.791.000 | $11.746.000 |
+| **Resultado Acumulado** | -$9.924.000 | -$18.863.000 | -$26.620.000 | -$32.998.000 | -$37.800.000 | -$40.829.000 | -$41.888.000 | -$40.780.000 | -$37.308.000 | -$31.275.000 | -$22.484.000 | -$10.738.000 |
+
+**🎯 Punto de equilibrio alcanzado en el MES 8** - Los ingresos mensuales superan los egresos mensuales.
+
+### Año 2 - Proyección Mensual
+
+| Concepto | Mes 13 | Mes 14 | Mes 15 | Mes 16 | Mes 17 | Mes 18 | Mes 19 | Mes 20 | Mes 21 | Mes 22 | Mes 23 | Mes 24 |
+|----------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
+| **Clientes totales estimados** | 670 | 755 | 845 | 940 | 1.040 | 1.145 | 1.255 | 1.370 | 1.490 | 1.615 | 1.745 | 1.880 |
+| **Clientes activos pagos** | 536 | 604 | 676 | 752 | 832 | 916 | 1.004 | 1.096 | 1.192 | 1.292 | 1.396 | 1.504 |
+| **Ingresos** | $37.118.000 | $41.827.000 | $46.813.000 | $52.076.000 | $57.616.000 | $63.433.000 | $69.527.000 | $75.898.000 | $82.546.000 | $89.471.000 | $96.673.000 | $104.152.000 |
+| **Costos Variables** | $10.720.000 | $12.080.000 | $13.520.000 | $15.040.000 | $16.640.000 | $18.320.000 | $20.080.000 | $21.920.000 | $23.840.000 | $25.840.000 | $27.920.000 | $30.080.000 |
+| **Costos Fijos** | $11.500.000 | $11.500.000 | $11.500.000 | $11.500.000 | $11.500.000 | $12.500.000 | $12.500.000 | $12.500.000 | $12.500.000 | $12.500.000 | $12.500.000 | $12.500.000 |
+| **Egresos Totales** | $22.220.000 | $23.580.000 | $25.020.000 | $26.540.000 | $28.140.000 | $30.820.000 | $32.580.000 | $34.420.000 | $36.340.000 | $38.340.000 | $40.420.000 | $42.580.000 |
+| **Resultado Mensual** | $14.898.000 | $18.247.000 | $21.793.000 | $25.536.000 | $29.476.000 | $32.613.000 | $36.947.000 | $41.478.000 | $46.206.000 | $51.131.000 | $56.253.000 | $61.572.000 |
+| **Resultado Acumulado** | $4.160.000 | $22.407.000 | $44.200.000 | $69.736.000 | $99.212.000 | $131.825.000 | $168.772.000 | $210.250.000 | $256.456.000 | $307.587.000 | $363.840.000 | $425.412.000 |
+
+**💰 Recuperación de inversión inicial alcanzada en el MES 13** - El resultado acumulado se vuelve positivo.
+
+### Año 3 - Proyección Mensual
+
+| Concepto | Mes 25 | Mes 26 | Mes 27 | Mes 28 | Mes 29 | Mes 30 | Mes 31 | Mes 32 | Mes 33 | Mes 34 | Mes 35 | Mes 36 |
+|----------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
+| **Clientes totales estimados** | 2.020 | 2.165 | 2.315 | 2.470 | 2.630 | 2.795 | 2.965 | 3.140 | 3.320 | 3.505 | 3.695 | 3.890 |
+| **Clientes activos pagos** | 1.616 | 1.732 | 1.852 | 1.976 | 2.104 | 2.236 | 2.372 | 2.512 | 2.656 | 2.804 | 2.956 | 3.112 |
+| **Ingresos** | $111.908.000 | $119.941.000 | $128.251.000 | $136.838.000 | $145.702.000 | $154.843.000 | $164.261.000 | $173.956.000 | $183.928.000 | $194.177.000 | $204.703.000 | $215.506.000 |
+| **Costos Variables** | $32.320.000 | $34.640.000 | $37.040.000 | $39.520.000 | $42.080.000 | $44.720.000 | $47.440.000 | $50.240.000 | $53.120.000 | $56.080.000 | $59.120.000 | $62.240.000 |
+| **Costos Fijos** | $12.500.000 | $12.500.000 | $12.500.000 | $12.500.000 | $13.500.000 | $13.500.000 | $13.500.000 | $13.500.000 | $13.500.000 | $13.500.000 | $13.500.000 | $13.500.000 |
+| **Egresos Totales** | $44.820.000 | $47.140.000 | $49.540.000 | $52.020.000 | $55.580.000 | $58.220.000 | $60.940.000 | $63.740.000 | $66.620.000 | $69.580.000 | $72.620.000 | $75.740.000 |
+| **Resultado Mensual** | $67.088.000 | $72.801.000 | $78.711.000 | $84.818.000 | $90.122.000 | $96.623.000 | $103.321.000 | $110.216.000 | $117.308.000 | $124.597.000 | $132.083.000 | $139.766.000 |
+| **Resultado Acumulado** | $492.500.000 | $565.301.000 | $644.012.000 | $728.830.000 | $818.952.000 | $915.575.000 | $1.018.896.000 | $1.129.112.000 | $1.246.420.000 | $1.371.017.000 | $1.503.100.000 | $1.642.866.000 |
+
+## Resumen Anual Consolidado
+
+| Año | Clientes Finales | Clientes Pagos Promedio | Ingresos Totales | Egresos Totales | Resultado Anual | Resultado Acumulado |
+|-----|------------------|------------------------|------------------|-----------------|-----------------|---------------------|
+| **Año 1** | 590 | 241 | $178.942.000 | $189.680.000 | -$10.738.000 | -$10.738.000 |
+| **Año 2** | 1.880 | 1.000 | $816.360.000 | $380.220.000 | $436.140.000 | $425.402.000 |
+| **Año 3** | 3.890 | 2.371 | $1.913.817.000 | $735.340.000 | $1.178.477.000 | $1.603.879.000 |
+| **TOTAL 3 AÑOS** | 3.890 | - | **$2.909.119.000** | **$1.305.240.000** | **$1.603.879.000** | - |
+
+## Balance y Punto de Equilibrio
+
+### Análisis de Viabilidad Financiera
+
+Después de optimizar el modelo de negocio, StockMind presenta indicadores financieros sólidos y alcanza viabilidad operativa en el corto plazo:
+
+### Punto de Equilibrio Operativo
+
+**Fórmula del Punto de Equilibrio:**
+```
+PE = Costos Fijos Mensuales / (Precio Promedio - Costo Variable Unitario)
+PE = $11.500.000 / ($69.250 - $16.000)
+PE = $11.500.000 / $53.250
+PE = 216 clientes pagos por mes
+```
+
+**✅ Punto de equilibrio alcanzado: MES 8**  
+**✅ Recuperación de inversión: MES 13**  
+
+
 ### Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente
 
 ## Balance y punto de equilibrio
