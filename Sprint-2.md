@@ -90,11 +90,6 @@ Para StockMind, ofrecemos una plataforma SaaS con modelo freemium optimizado. He
 | Plan Empresarial | Productos ilimitados, usuarios ilimitados, API access, soporte 24/7 | $180.000 |
 | **Valor Promedio Ponderado** | Mix optimizado (20% Gratuito→conversión, 45% Básico, 30% Premium, 5% Empresarial) | **$69.250** |
 
-**Estrategia de conversión:** 
-- 14 días de prueba gratuita para generar engagement
-- Tasa de conversión esperada de gratuito a pago: 35% (después de prueba)
-- Upgrade de Básico a Premium: 15% trimestral
-
 ## Proyección en el Primer Año de Operación
 
 En esta sección se hará una proyección del primer año de operación calculando mes a mes, durante 12 meses, la cantidad de productos que espera vender o clientes que espera atender.
