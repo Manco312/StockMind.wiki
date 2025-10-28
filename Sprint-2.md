@@ -156,6 +156,9 @@ Después de optimizar el modelo de negocio, StockMind presenta indicadores finan
 
 ### Punto de Equilibrio Operativo
 
+<img width="1918" height="940" alt="image" src="https://github.com/user-attachments/assets/eb1fd3b3-e200-4a96-bd63-4139eef94c9b" />
+
+
 **Fórmula del Punto de Equilibrio:**
 ```
 PE = Costos Fijos Mensuales / (Precio Promedio - Costo Variable Unitario)
@@ -167,8 +170,7 @@ PE = 216 clientes pagos por mes
 **✅ Punto de equilibrio alcanzado: MES 8**  
 **✅ Recuperación de inversión: MES 13**  
 ### (Gráfica de egresos vs ingresos)
-<img width="1918" height="940" alt="image" src="https://github.com/user-attachments/assets/eb1fd3b3-e200-4a96-bd63-4139eef94c9b" />
-
+<img width="1919" height="940" alt="image" src="https://github.com/user-attachments/assets/d1952dc6-1a69-4f23-958b-b5f5ba01bf97" />
 
 ## Protocolo Pruebas de Usabilidad
 
