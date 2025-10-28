@@ -2,6 +2,51 @@
 
 ## Estrategia de Marketing y Ventas
 
+### Público Objetivo y Propuesta de Valor
+
+StockMind se dirige principalmente a **tenderos de barrio en Colombia** (segmento de 1.3 millones de tiendas), específicamente propietarios de 25-55 años en zonas urbanas de estratos 2-4 que enfrentan pérdidas económicas por gestión manual de inventarios. Como segmento secundario, atendemos a **preventistas y distribuidoras** que necesitan optimizar sus rutas de visita y conocer el inventario real de sus clientes.
+
+Nuestra propuesta de valor se resume en: **"Tu inventario inteligente que nunca descansa, incluso sin internet"**. Nos diferenciamos por tres elementos clave: funcionalidad offline completa (crítico en zonas con conectividad limitada), interfaz simple pensada para personas con alfabetización digital básica, y análisis predictivos con IA a un precio accesible desde $55.000/mes.
+
+El mercado objetivo inicial (SOM) son 5.000 tiendas en los primeros 3 años, representando apenas el 1.25% del mercado disponible en ciudades principales, lo que demuestra una meta conservadora y alcanzable.
+
+### Estrategia de Adquisición de Clientes
+
+La estrategia se divide en tres fases temporales con tácticas específicas para cada etapa de madurez del negocio.
+
+**Fase 1: Lanzamiento y Validación (Meses 1-6)**
+
+El foco inicial está en conseguir los primeros 200 clientes pagos validando el producto-mercado fit. La táctica principal es **publicidad digital hipersegmentada** en Facebook, Instagram y Google Ads con presupuesto de $800.000/mes, dirigida específicamente a barrios con alta concentración de tiendas. Los anuncios destacan el dolor específico: "¿Cuánto dinero pierdes por productos vencidos o agotados?" con llamados a acción directos a un trial gratuito de 14 días.
+
+Complementamos con **marketing de contenido local**: blog con artículos SEO sobre "cómo reducir pérdidas en tiendas" y videos cortos en TikTok/Reels mostrando casos de uso reales ($300.000/mes). La estrategia de trial incluye onboarding automatizado por email y WhatsApp, con seguimiento en días 1, 3, 7, 10 y 13 para maximizar la conversión esperada del 35% de trial a pago.
+
+**Fase 2: Crecimiento Acelerado (Meses 7-18)**
+
+Una vez validado el modelo, escalamos con tres palancas: **programa de referidos** ("Recomienda y Gana" con 1 mes gratis para quien refiere), **alianzas estratégicas con distribuidoras** ofreciendo licencias grupales subsidiadas, y **marketing de guerrilla BTL** con demos presenciales en plazas de mercado y centrales de abastos ($300.000/mes en material físico).
+
+Las alianzas con distribuidoras (Coca-Cola, Postobón, Bavaria, Alpina) son especialmente estratégicas: cada distribuidor puede traer 50-100 tiendas simultáneamente, reduciendo el CAC a casi cero para esos clientes. El pitch para distribuidoras es claro: "Sus preventistas sabrán qué hay en cada tienda antes de visitarla, aumentando ventas y reduciendo visitas improductivas".
+
+Documentamos en video 10 casos de éxito con métricas concretas ("Doña María redujo pérdidas en $450.000/mes") que se distribuyen en redes sociales y presentaciones comerciales. También iniciamos webinars gratuitos mensuales sobre "Cómo mejorar la rentabilidad de tu tienda" para posicionarnos como expertos del sector.
+
+**Fase 3: Consolidación y Liderazgo (Meses 19-36)**
+
+Con tracción comprobada, invertimos en **posicionamiento de marca** mediante relaciones públicas (medios como La República, Portafolio, Enter.co), participación en premios de innovación (iNNpulsa, Apps.co), y un **programa de embajadores** con los 20 tenderos más satisfechos que reciben suscripción gratuita y compensación por generar testimonios y participar en eventos.
+
+La expansión geográfica es gradual: consolidar Medellín (meses 1-12), expandir a Bogotá y Cali (meses 12-24), luego ciudades secundarias (meses 24-36). Cada mercado recibe campañas hiper-locales adaptadas al dialecto y costumbres regionales, trabajando con gremios y cámaras de comercio locales.
+
+### Canales de Comunicación y Ventas
+
+Operamos un **modelo híbrido de ventas** donde el 70% de clientes llega por canal self-service (landing page optimizada → trial → conversión automática), 20% por ventas asistidas vía WhatsApp Business y llamadas, y 10% por ventas B2B consultivas a distribuidoras con contratos anuales.
+
+Los canales digitales principales son:
+
+- **Redes sociales**: Facebook/Instagram (5-7 posts/semana) con contenido educativo y casos de éxito, TikTok (3-5 videos/semana) con tips virales, YouTube (2 videos/semana) con tutoriales extensos, y LinkedIn para targeting B2B
+- **WhatsApp Business**: Canal prioritario de soporte y ventas asistidas con mensajes automatizados para onboarding y respuestas rápidas
+- **Email marketing**: Newsletters semanales y secuencias automatizadas de bienvenida, activación durante trial, re-engagement y upselling
+- **Sitio web**: Landing page optimizada para conversión con chat en vivo (chatbot + humano) y portal de clientes
+
+Los eventos presenciales complementan lo digital: participación en 2-3 ferias anuales de Fenalco/Cámaras de Comercio ($400.000/mes de presupuesto) y activaciones en zonas comerciales (2 por mes).
+
 ## Finanzas
 
 ### Presupuesto pre-operación
