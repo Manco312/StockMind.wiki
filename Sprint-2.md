@@ -114,7 +114,7 @@ Complete la siguiente tabla de acuerdo con las proyecciones realistas del mercad
 | **Resultado Mensual** | -$9.924.000 | -$8.939.000 | -$7.757.000 | -$6.378.000 | -$4.802.000 | -$3.029.000 | -$1.059.000 | $1.108.000 | $3.472.000 | $6.033.000 | $8.791.000 | $11.746.000 |
 | **Resultado Acumulado** | -$9.924.000 | -$18.863.000 | -$26.620.000 | -$32.998.000 | -$37.800.000 | -$40.829.000 | -$41.888.000 | -$40.780.000 | -$37.308.000 | -$31.275.000 | -$22.484.000 | -$10.738.000 |
 
-**🎯 Punto de equilibrio alcanzado en el MES 8** - Los ingresos mensuales superan los egresos mensuales.
+**Punto de equilibrio alcanzado en el MES 8** - Los ingresos mensuales superan los egresos mensuales.
 
 ### Año 2 - Proyección Mensual
 
@@ -129,7 +129,7 @@ Complete la siguiente tabla de acuerdo con las proyecciones realistas del mercad
 | **Resultado Mensual** | $14.898.000 | $18.247.000 | $21.793.000 | $25.536.000 | $29.476.000 | $32.613.000 | $36.947.000 | $41.478.000 | $46.206.000 | $51.131.000 | $56.253.000 | $61.572.000 |
 | **Resultado Acumulado** | $4.160.000 | $22.407.000 | $44.200.000 | $69.736.000 | $99.212.000 | $131.825.000 | $168.772.000 | $210.250.000 | $256.456.000 | $307.587.000 | $363.840.000 | $425.412.000 |
 
-**💰 Recuperación de inversión inicial alcanzada en el MES 13** - El resultado acumulado se vuelve positivo.
+**Recuperación de inversión inicial alcanzada en el MES 13** - El resultado acumulado se vuelve positivo.
 
 ### Año 3 - Proyección Mensual
 
@@ -171,19 +171,9 @@ PE = 216 clientes pagos por mes
 
 **✅ Punto de equilibrio alcanzado: MES 8**  
 **✅ Recuperación de inversión: MES 13**  
+### (Gráfica de egresos vs ingresos)
+<img width="1918" height="940" alt="image" src="https://github.com/user-attachments/assets/eb1fd3b3-e200-4a96-bd63-4139eef94c9b" />
 
-
-### Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente
-
-## Balance y punto de equilibrio
-
-### Proyección primer año
-
-### Proyección segundo año
-
-### Proyección tercer año
-
-### Punto de equilibrio (Gráfica de egresos vs ingresos)
 
 ## Protocolo Pruebas de Usabilidad
 
