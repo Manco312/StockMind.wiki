@@ -10,7 +10,7 @@ Presupuesto estimado para el desarrollo de **StockMind** desarrollado en **Next.
 
 | **RUBROS** | **FUENTES** | **TOTAL** |
 |-----------|:-----------:|----------:|
-| | Propio (equipo emprendedor) | Otras fuentes (Fondo de Innovación Universitario) | |
+| | Inversionistas | Otras fuentes (Fondo de Innovación Universitario) | |
 | **PERSONAL** (desarrollo y diseño - 3 meses) | $4.000.000 | $2.000.000 | **$6.000.000** |
 | **EQUIPOS** (computador, periféricos esenciales) | $2.500.000 | — | **$2.500.000** |
 | **SOFTWARE** (Suscripción OpenAI + Supabase) | $600.000 | $600.000 | **$1.200.000** |
