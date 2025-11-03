@@ -1,3 +1,12 @@
+# **Introducción**
+
+Bienvenido al manual de usuario de **StockMind**, una herramienta diseñada para optimizar la gestión de inventarios, pedidos y ventas de manera eficiente y automatizada.
+En este documento encontrarás las instrucciones necesarias para utilizar cada una de las funcionalidades del sistema, desde la creación de productos hasta el seguimiento de órdenes.
+
+> Es importante tener en cuenta que, a lo largo de este manual, las palabras **“orden”** y **“pedido”** se emplean como **sinónimos**, refiriéndose al mismo proceso dentro de la plataforma.
+
+StockMind busca facilitar tu trabajo diario y mejorar el control de tu negocio. ¡Comencemos!
+
 ## Inicio de sesión
 <img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/3b7cea53-7166-4dda-9ed8-9cff245399c6" />
 
@@ -78,10 +87,11 @@ Para hacer un nuevo pedido, seleccionar un producto del inventario del menú des
 
 Una vez la distribuidora responde a la petición de un nuevo pedido, llega una notificación. Al dar clic en esta se puede acceder a la vista para marcar una orden como recibida (cuando lleguen las existencias del producto ordenado).
 
-### Alternativa
+### Alternativa: Página "Gestionar Pedidos"
 <img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/5684fbf0-ef72-4648-a146-94b3bf474bf4" />
 
 También se puede acceder a la vista para recibir una orden desde la vista "Gestión de pedidos" del encargado del inventario.
+> En esta página se puede visualizar todo el historial de pedidos de la tienda. Estos se clasifican en aceptados, pendientes, rechazados y recibidos.
 
 ### Vista para aceptar pedido
 <img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/e89f0155-6c02-42ad-a152-281b3e3247d5" />
@@ -97,6 +107,54 @@ Cuando se recibe el pedido, se puede ver la información general de este. Tambi�
 
 # Flujo de uso: Distribuidor
 
+## Dashboard Principal
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/5bbc6335-96aa-4c9b-a99a-b8470e944c19" />
+
+1. **Campana de notificaciones:** Desde aquí se reciben las notificaciones del estado de ordenes. Es una herramienta de fácil acceso para la gestión de las mismas.
+
+2. **Barra lateral:** Desde esta se puede desplazar a las diferentes secciones de la página.
+
+3. **Resumen de inventario:** Aquí se ve un resumen general de las tiendas aliadas y del inventario de la distribuidora.
+
+4. **Botón añadir tienda:** Un enlace directo para añadir una nueva tienda aliada.
+
+5. **Botón registrar encargado:** Enlace directo para registrar un nuevo encardado de tienda para asociarlo a esta.
+
+## Vista de inventario del distribuidor
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/084d7edd-cad8-4194-9378-9c39b90fc73e" />
+
+1. **Agregar nuevo producto:** Se puede diligenciar la información del formulario para agregar un nuevo producto al catálogo de la distribuidora. Para finalizar, dar clic en "Agregar".
+
+2. **Botón Editar:** Al dar clic en este botón se puede editar un producto específico. Los campos de edición son los mismos que al agregar un nuevo producto. Para finalizar, dar clic en "Actualizar".
+
+3. **Botón Eliminar:** Presionar para eliminar un producto del catálogo.
+
+4. **Catálogo de productos:** Aquí se ve un catálogo de todos los productos ofrecidos por la distribuidora.
+
+### Vista Tiendas Aliadas
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/496b5ad2-06fd-4126-8535-bc3f1da4cce0" />
+Aquí se pueden visualizar todas las tiendas aliadas de la distribuidora.
+
+1. **Botón Ver Historial:** Enlace directo para registrar un nuevo encardado de tienda para asociarlo a esta.
+
+2. **Botón Añadir Tienda:** Un enlace directo para añadir una nueva tienda aliada.
+
+3. **Ver historial:** Para visualizar el historial de pedidos de una tienda.
+
+### Vista para registrar Nueva Tienda
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/1153ee71-c8ea-41ed-b848-90c7351f6007" />
+
+Llenar los campos correspondientes y presionar "Añadir tienda".
+> Se debe registrar una nueva tienda antes de registrar un nuevo encargado.
+
+### Vista para registrar Nuevo Encargado
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/3211051c-7d32-4745-b5b1-a14b1804aa3a" />
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/6b28bef4-550b-45d2-97aa-9278bff40add" />
+
+Llenar los campos correspondientes, seleccionar la tienda respectiva del menú desplegable y presionar "Registrar Encargado".
+
+
+### Recepción de nueva orden
 <img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/468e986c-4728-4163-b786-a8d40e5e2251" />
 
 Al recibir una nueva orden, se visualizará una notificación en la campana. Al dar click en esta se puede entrar a la vista para responder una orden pendiente. 
@@ -110,6 +168,12 @@ Para responder una orden se especifica el lote (batch) que se va a enviar y la f
 <img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/7d6dc26b-736c-4282-aaa9-54edc17889de" />
 
 También se puede acceder a la vista para responder orden desde la visualización general de los pedidos de una tienda específica. Se accede a esta con el botón "Responder".
+
+### Orden marcada como recibida por tienda
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/e372c381-d357-4eb1-ac77-b5677159f0b9" />
+
+Cuando el encargado de inventario de una tienda marca una orden como recibida, llega la notificación. Al presionar esta se puede acceder a toda la información del historial de pedidos de la tienda en la página correspondiente.
+
 
 
 
