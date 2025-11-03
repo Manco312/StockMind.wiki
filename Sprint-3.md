@@ -1,13 +1,13 @@
-# Sprint 3 - Producto Final
+# Entregable Sprint 3 - Producto Final
 
 ## Riesgos y contingencias
 
 ## Conclusión y viabilidad
 
-## Resultados Pruebas de Usabilidad
+## Resultados pruebas de usabilidad
 
-## Manual de Usuario
+## Manual de usuario
 Visita la página del [Manual de uso de StockMind](https://github.com/Manco312/StockMind/wiki/Manual-de-Usuario)
 
-## Despliegue de la Aplicación
+## Despliegue de la aplicación
 
