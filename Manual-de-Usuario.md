@@ -1,1 +1,118 @@
-Manual de usuario
+## Inicio de sesión
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/3b7cea53-7166-4dda-9ed8-9cff245399c6" />
+
+Al entrar a la página de inicio dar clic en Entrar.
+
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/add86622-0681-4ff2-8309-d3c8d80079ef" />
+
+Iniciar sesión como dueño de tienda o distribuidor con las credenciales previamente asignadas para finalmente iniciar sesión.
+
+# Flujo de uso: Encargado de Inventario en tienda
+
+## Dashboard Principal
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/1f243978-f641-4b9e-92eb-660d8ea7cda3" />
+
+1. **Campana de notificaciones:** Desde aquí se reciben las notificaciones del estado de ordenes. Es una herramienta de fácil acceso para la gestión de las mismas.
+
+2. **Resumen de inventario:** Aquí se ve un resumen general del inventario de la tienda.
+
+3. **Barra lateral:** Desde esta se puede desplazar a las diferentes secciones de la página.
+
+4. **Botón agregar productos:** Un enlace directo para añadir un nuevo producto al inventario de la tienda.
+
+5. **Botón alertas activas:** Enlace directo a vista de alertas de la página.
+
+## Inventario 
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/b90b3d4d-187c-4822-806b-396098023814" />
+
+Esta es la vista principal del inventario. Desde esta se puede acceder al menú de alertas, añadir nuevos productos al inventario y buscar productos. También se ve una información general de cada producto.
+
+### Vista específica de producto
+<img width="auto" height="200" alt="image" src="https://github.com/user-attachments/assets/e24949f3-73b0-49fb-91c3-2902a66315ab" />
+
+Acá se puede ver precio de venta en la tienda, stock actual y stcok mínimo de cada producto. Las etiquetas en la imagen corresponden a:
+1. **Etiqueta de disponibilidad:** Indica si el producto está disponible en la distribuidora.
+2. **Botón Editar:** Para acceder a la página de edición de producto.
+3. **Botón Historial:** Para acceder a la página de historial de actualizaciones de un producto.
+
+### Página de edición de producto
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/a0b41f0d-e8e3-4f49-8b24-fe37fc0f1baa" />
+
+Acá se puede editar el precio de venta, stock mínimo y/o cantidad actual de un producto específico.
+> Para editar la cantidad actual de un producto marcar la casilla "Modificar Stock", seleccionar el lote correspondiente e ingresar la nueva cantidad. Si el cambio de stock viene de una orden, se ajusta automáticamente.
+
+### Página de historial de actualizaciones
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/789cfdc2-b0a8-43e5-80aa-394a16784065" />
+
+Acá se pueden visualizar todas las actualizaciones de un producto para tener control de historial de precios y cantidades. 
+
+### Página para añadir productos al inventario
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/e73fc2ac-99b1-4ec6-bd80-41e9f05363eb" />
+
+Seguir las indicaciones. Para seleccionar un producto, hacer click en la tarjeta de este.
+
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/9de34a13-ea69-46ba-817b-f8985cf0fee2" />
+
+Al seleccionar todos los productos que se quieren añadir, dar click en "Agregar n productos".
+
+
+### Página de alertas
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/550c9bc5-7366-49b7-bb2d-c54d2ea7516f" />
+
+
+Acá se pueden visualizar las alertas de stock bajo y de productos vencidos en caso de que haya alguno. Desde aquí se puede hacer una orden para un producto con bajo stock desde el botón "Hacer pedido". En caso de que ya haya un pedido en curso, se muestra el mensaje de notificación.
+
+
+## Pedidos
+
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/7900b144-3421-4da4-b944-4f9c949cf580" />
+
+Esta es la vista principal de los pedidos. Desde esta se puede hacer un nuevo pedido, visualizar y gestionar los pedidos actuales. También se ve una información general de todos los pedidos de la tienda.
+
+### Página de Nuevo Pedido
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/9d62eeba-9f8e-4c60-8dfa-d99505f1c3fc" />
+
+Para hacer un nuevo pedido, seleccionar un producto del inventario del menú desplegable e indicar la cantidad. Para confirmar presionar "Crear pedido". Al crear un nuevo pedido, este se encontraá en estado "pending" hasta que sea aceptado o rechazado por la distribuidora.
+
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/e5db26dc-c268-4933-b442-016294031ac2" />
+
+Una vez la distribuidora responde a la petición de un nuevo pedido, llega una notificación. Al dar clic en esta se puede acceder a la vista para marcar una orden como recibida (cuando lleguen las existencias del producto ordenado).
+
+### Alternativa
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/5684fbf0-ef72-4648-a146-94b3bf474bf4" />
+
+También se puede acceder a la vista para recibir una orden desde la vista "Gestión de pedidos" del encargado del inventario.
+
+### Vista para aceptar pedido
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/e89f0155-6c02-42ad-a152-281b3e3247d5" />
+
+Cuando se recibe el pedido, se puede ver la información general de este. También se debe llenar el campo para guardar la ubicación del producto en la tienda. Finalmente presionar "Confirmar recepción".
+
+
+
+
+
+
+
+
+# Flujo de uso: Distribuidor
+
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/468e986c-4728-4163-b786-a8d40e5e2251" />
+
+Al recibir una nueva orden, se visualizará una notificación en la campana. Al dar click en esta se puede entrar a la vista para responder una orden pendiente. 
+
+### Vista para responder orden
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/bf7a1d54-ffae-46aa-931b-c6ebdfebe937" />
+
+Para responder una orden se especifica el lote (batch) que se va a enviar y la fecha de expiración de los productos en el lote. Finalmente dar clic en "Aceptar orden". También se puede rechazar la orden con el botón "Rechazar".
+
+### Alternativa
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/7d6dc26b-736c-4282-aaa9-54edc17889de" />
+
+También se puede acceder a la vista para responder orden desde la visualización general de los pedidos de una tienda específica. Se accede a esta con el botón "Responder".
+
+
+
+
+
+
