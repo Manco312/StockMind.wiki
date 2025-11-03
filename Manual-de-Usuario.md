@@ -139,7 +139,7 @@ Aquí se pueden visualizar todas las tiendas aliadas de la distribuidora.
 
 2. **Botón Añadir Tienda:** Un enlace directo para añadir una nueva tienda aliada.
 
-3. **Ver historial:** Para visualizar el historial de pedidos de una tienda.
+3. **Ver historial:** Para visualizar el historial de pedidos de una tienda. Se puede visualizar la interfaz de esta página abajo, bajo el título "Alternativa: Historial de pedidos de Tienda Aliada".
 
 ### Vista para registrar Nueva Tienda
 <img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/1153ee71-c8ea-41ed-b848-90c7351f6007" />
@@ -164,7 +164,7 @@ Al recibir una nueva orden, se visualizará una notificación en la campana. Al 
 
 Para responder una orden se especifica el lote (batch) que se va a enviar y la fecha de expiración de los productos en el lote. Finalmente dar clic en "Aceptar orden". También se puede rechazar la orden con el botón "Rechazar".
 
-### Alternativa
+### Alternativa: Historial de pedidos de Tienda Aliada
 <img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/7d6dc26b-736c-4282-aaa9-54edc17889de" />
 
 También se puede acceder a la vista para responder orden desde la visualización general de los pedidos de una tienda específica. Se accede a esta con el botón "Responder".
