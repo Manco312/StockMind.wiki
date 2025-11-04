@@ -11,3 +11,6 @@ Visita la página del [Manual de uso de StockMind](https://github.com/Manco312/S
 
 ## Despliegue de la aplicación
 
+### Descripción del despliegue
+
+StockMind está desplegado a través de GCP y hace uso de las tecnologías Docker y Watchtower para realizar un despliegue continuo/automático. El proceso es mantenible y escalable debido a que se usan GitHub actions 
