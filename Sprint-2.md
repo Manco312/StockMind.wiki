@@ -221,20 +221,13 @@ PE = 216 clientes pagos por mes
 
 ## Pruebas Automáticas de Software
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Funcionalidad (H.U) | Tipo de prueba | Justificación
--- | -- | --
-H.U 9 – Consultar historial de pedidos | E2E + Integración | Necesita probar que se muestren correctamente los pedidos y sus datos, así como la comunicación con el backend.
-H.U 10 – Registrar nuevos usuarios (encargados) | E2E + Unitarias | Se valida el flujo completo de registro (formulario) y las funciones de validación del formulario individualmente.
-H.U 11 – Registrar nuevas tiendas | E2E + Integración | Es un flujo de creación de entidad; requiere comprobar formulario + persistencia.
-H.U 12 – Reducir stock por vencimiento | Unitarias + Integración | Es una lógica interna del backend o cron job; se valida la función que calcula vencimientos y reduce stock.
-H.U 13 – CRUD productos de distribuidora | E2E + Unitarias | Flujos CRUD deben probar creación, edición, eliminación desde la UI y la función del servicio.
-H.U 14 – Enviar pedidos a distribuidora | E2E + Integración | Se prueba envío de pedido completo y que el backend lo registre correctamente.
-H.U 15 – Aceptar o rechazar pedidos | E2E + Integración | El preventista debe poder cambiar estado y ver actualización inmediata.
-H.U 16 – Confirmar llegada de envío | E2E + Unitarias | El encargado debe confirmar entrega y actualizar inventario; se prueba la función que actualiza el stock.
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Funcionalidad (H.U)                        | Tipo de prueba           | Justificación                                                                                                                                       |
+|--------------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| H.U 9 – Consultar historial de pedidos     | E2E + Integración         | Necesita probar que se muestren correctamente los pedidos y sus datos, así como la comunicación con el backend.                                    |
+| H.U 10 – Registrar nuevos usuarios (encargados) | E2E + Unitarias        | Se valida el flujo completo de registro (formulario) y las funciones de validación del formulario individualmente.                                |
+| H.U 11 – Registrar nuevas tiendas          | E2E + Integración         | Es un flujo de creación de entidad; requiere comprobar formulario + persistencia.                                                                 |
+| H.U 12 – Reducir stock por vencimiento     | Unitarias + Integración   | Es una lógica interna del backend o cron job; se valida la función que calcula vencimientos y reduce stock.                                        |
+| H.U 13 – CRUD productos de distribuidora   | E2E + Unitarias           | Flujos CRUD deben probar creación, edición, eliminación desde la UI y la función del servicio.                                                     |
+| H.U 14 – Enviar pedidos a distribuidora    | E2E + Integración         | Se prueba envío de pedido completo y que el backend lo registre correctamente.                                                                    |
+| H.U 15 – Aceptar o rechazar pedidos        | E2E + Integración         | El preventista debe poder cambiar estado y ver actualización inmediata.                                                                            |
+| H.U 16 – Confirmar llegada de envío        | E2E + Unitarias           | El encargado debe confirmar entrega y actualizar inventario; se prueba la función que actualiza el stock.                                         |
