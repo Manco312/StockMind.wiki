@@ -6,6 +6,63 @@
 
 ## Resultados pruebas de usabilidad
 
+Se ejecutaron las pruebas de usabilidad siguiendo el protocolo definido. Por motivos de disponibilidad y logística, no fue posible realizar las pruebas con tenderos ni personal de distribuidora, por lo que participaron 9 usuarios comunes. Aun así, las pruebas permitieron identificar problemas de uso generales y oportunidades claras de mejora en la interfaz y los flujos principales.
+
+### 1. Ejecución del protocolo
+
+* ¿Se aplicaron todas las tareas del protocolo?
+Sí. Se realizaron las 5 tareas planificadas (login, crear producto, registrar venta, notificación→pedido y consulta de reportes.
+
+* ¿Los participantes representaron al público objetivo?
+No completamente. No se logró reclutar tenderos ni personal de distribuidora. En su lugar se utilizaron personas comunes que presentan un nivel de familiaridad tecnológica.
+
+* ¿Se siguió el protocolo de preguntas de seguimiento/entrevista?
+Sí. Se aplicaron las preguntas del protocolo, además de preguntas de sondeo.
+
+### 2. Datos recogidos
+
+* Datos recopilados: tiempos por tarea, tasas de éxito (sin ayuda), errores, notas observacionales y comentarios.
+
+* Organización: participantes codificados (U01…U09); dataset con métricas crudas usado para análisis comparativo.
+
+### 3. Resultados cuantitativos (resumen)
+
+Nota: Los tiempos y las dificultades pueden ser ligeramente mayores debido a que los usuarios no pertenecen al público objetivo.
+
+Participantes: 9 usuarios.
+
+Tiempos promedio:
+
+Login: 35–45 s (dentro del rango esperado).
+
+Registrar producto: 2:10 min.
+
+Actualizar stock por venta: 1 min.
+
+Notificación → pedido: 3 min.
+
+Errores críticos: promedio 0.6 por tarea.
+
+Satisfacción (1–5): 4.6
+
+### 4. Resultados cualitativos
+
+Puntos fuertes
+
+* La navegación principal es intuitiva incluso para usuarios sin experiencia en inventarios.
+
+* El flujo de actualización de stock es rápido de entender.
+
+* El flujo de manejo de inventario de la distribuidora es fácil de entender.
+
+Problemas recurrentes
+
+* Complejidad en creación de pedidos.
+
+### 5. Conclusiones y recomendaciones
+
+Aunque los participantes no coincidieron con el público objetivo, las pruebas revelaron problemas de usabilidad generales que igualmente afectarían a tenderos o personal preventista.
+
 ## Manual de usuario
 Visita la página del [Manual de uso de StockMind](https://github.com/Manco312/StockMind/wiki/Manual-de-Usuario)
 
