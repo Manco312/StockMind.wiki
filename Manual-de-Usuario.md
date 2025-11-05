@@ -98,6 +98,22 @@ También se puede acceder a la vista para recibir una orden desde la vista "Gest
 
 Cuando se recibe el pedido, se puede ver la información general de este. También se debe llenar el campo para guardar la ubicación del producto en la tienda. Finalmente presionar "Confirmar recepción".
 
+### Página de analítica y estadísticas
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/03912532-eaaa-45eb-b000-3cc3640c93a2" />
+
+En esta sección se divide en varias partes que facilitan la gestión del inventario del dueño de tienda, entre estas están:
+1. Filtros de análisis: Para filtrar las ventas por rango de días y categorías.
+2. Análisis con IA: Para generar reportes con IA de flujo de ventas y rotación de productos. 
+
+Sección de productos
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/41bc455a-7443-4a7b-b1e1-c5d6602fb0ae" />
+
+Sección de insights y recomendaciones y descarga de análisis mensual y de rotación de productos
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/5e3a8006-9ea0-49db-909c-01eaad93d286" />
+
+Para acceder a los reportes, dar click en el botón "Descargar".
+
+
 
 
 
@@ -173,6 +189,24 @@ También se puede acceder a la vista para responder orden desde la visualizació
 <img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/e372c381-d357-4eb1-ac77-b5677159f0b9" />
 
 Cuando el encargado de inventario de una tienda marca una orden como recibida, llega la notificación. Al presionar esta se puede acceder a toda la información del historial de pedidos de la tienda en la página correspondiente.
+
+
+### Sección de estadísticas
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/fb7a8028-cb1b-4cbc-bbe6-9110cc70d7fb" />
+
+Se pueden filtrar las estadístcias por periodo de tiempo y categorías.
+> Al presionar el botón "Ver análisis" se puede acceder a:
+
+Resúmen de actividad de tiendas
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/e880d002-bdb5-4b63-8cff-86e18380ca73" />
+
+### Rotación de productos
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/b588e51a-df2b-4735-9d25-a53ee7a2c8fa" />
+
+### Insights y recomendaciones
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/e1bf09ba-6f56-4191-bddc-03256190d42f" />
+
+Aquí se incluye un análisis detallado de que productos priorizar, cuales sacar del mercado e información de valor sobre ventas y las tiendas aliadas.
 
 
 
