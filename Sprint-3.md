@@ -105,8 +105,6 @@ Sí. Se aplicaron las preguntas del protocolo, además de preguntas de sondeo.
 
 * Datos recopilados: tiempos por tarea, tasas de éxito (sin ayuda), errores, notas observacionales y comentarios.
 
-* Organización: participantes codificados (U01…U09); dataset con métricas crudas usado para análisis comparativo.
-
 ### 3. Resultados cuantitativos (resumen)
 
 Nota: Los tiempos y las dificultades pueden ser ligeramente mayores debido a que los usuarios no pertenecen al público objetivo.
