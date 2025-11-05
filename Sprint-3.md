@@ -19,7 +19,7 @@ Gracias a la integración con GitHub Actions y Docker Hub, cada vez que se reali
 Este enfoque garantiza un proceso mantenible, escalable y confiable.
 La aplicación está disponible en el siguiente enlace:
 
-[http://34.63.74.154](http://34.63.74.154)
+[http://34.29.53.93](http://34.29.53.93)
 
 ### Proceso de despliegue
 
