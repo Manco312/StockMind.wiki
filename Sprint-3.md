@@ -20,3 +20,6 @@ Este enfoque garantiza un proceso mantenible, escalable y confiable.
 La aplicación está disponible en el siguiente enlace:
 
 [http://34.63.74.154](http://34.63.74.154)
+
+### Proceso de despliegue
+
