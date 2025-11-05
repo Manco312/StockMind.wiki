@@ -22,9 +22,7 @@
 - [Weekly 10](https://github.com/Manco312/StockMind/wiki/Weekly-10)
 - [Weekly 11](https://github.com/Manco312/StockMind/wiki/Weekly-11)
 - [Weekly 12](https://github.com/Manco312/StockMind/wiki/Weekly-12)
-- [Weekly 13](https://github.com/Manco312/StockMind/wiki/Weekly-13)
-- [Weekly 14](https://github.com/Manco312/StockMind/wiki/Weekly-14)
-- [Weekly 15](https://github.com/Manco312/StockMind/wiki/Weekly-15)
+
 
 ## 📅 Flujo de Trabajo
 
