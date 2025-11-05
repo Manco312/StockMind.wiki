@@ -234,7 +234,111 @@ Se evaluarán las funcionalidades críticas que impactan directamente en la redu
 
 * Generar y revisar reporte de rotación / ventas recomendadas.
 
-* Crear pedido a distribuidora (preventa) con sugerencia automática.
+* Crear pedido a distribuidora (preventa).
+
+3. Hipótesis y preguntas de investigación
+Hipótesis principales
+
+* H1: Los usuarios de tiendas podrán completar las tareas de actualización de inventario y responder a alertas de bajo stock en menos de 3 minutos por tarea con una tasa de éxito ≥ 80%.
+
+* H2: El sistema de notificaciones es percibido como útil y reduce el tiempo que toma detectar productos con bajo stock.
+
+
+Preguntas de investigación
+
+* ¿Las tareas están redactadas de forma comprensible y representan objetivos reales del usuario (tiendero/preventa)?
+
+* ¿Las métricas (tiempo, tasa de éxito, errores, satisfacción) muestran mejora respecto a la gestión manual?
+
+* ¿Los criterios de evaluación son medibles y adecuados (tiempo, tasa de éxito, número de errores, puntuación de satisfacción)?
+
+### 4. Perfil y reclutamiento de participantes
+Perfiles
+
+* Tiendas de barrio (usuario final): Perfil: encargados o dueños de tiendas que gestionan inventario manualmente; edad 20 en adelante.
+
+* Personal de distribuidora (usuario final): Perfil: personal de preventa o bodega que usa sistemas para coordinar pedidos.
+
+Reclutamiento
+
+* Contacto directo con la distribuidora asociada y visitas a tiendas cercanas; ofrecer incentivo (recarga, cupón, o ayuda técnica) y horario flexible.
+
+### 5. Entorno y dispositivos de prueba
+
+* Entorno presencial: laboratorio de pruebas o sala en la distribuidora; preferible en la misma tienda (pruebas en contexto).
+
+* Entorno remoto (opcional): sesión controlada por videollamada con guía del moderador y compartición de pantalla.
+
+* Dispositivos: smartphones Android de gama baja/media, y iPhones si es posible. También probar en tablet/PC para el personal de distribuidora.
+
+* Cuentas y datos: Cuentas preparadas con usuarios de tipo preventista y tendero; con datos de prueba pre-cargados.
+
+### 6. Métricas y criterios de éxito (medibles)
+Métricas cuantitativas
+
+* Tasa de éxito: % de usuarios que completan la tarea sin ayuda. Objetivo: ≥ 80%.
+
+* Tiempo en tarea: tiempo desde inicio hasta finalización. Objetivo ejemplo:
+
+1. > Login/abrir tienda: < 45 s
+
+2. > Actualizar stock de 1 producto: < 90 s
+
+3. > Revisar notificación y crear pedido: < 3 min
+
+* Errores: número de errores graves por tarea (ej. datos perdidos, acciones irreversibles). Objetivo: ≤ 0.5 errores graves / tarea en promedio.
+
+* Tasa de recuperación: porcentaje de usuarios que se recuperan de un error sin ayuda. Objetivo: ≥ 75%.
+
+Métricas cualitativas
+
+* Satisfacción: encuesta post-tarea y post-test en escala 1–5. Objetivo: media ≥ 4.
+
+* Comentarios observacionales: flujo mental, dificultades, sugerencias.
+
+### 7. Tareas
+
+Al participante se le entrega únicamente la tarea como objetivo — él debe descubrir cómo resolverla por su cuenta (método think-aloud).
+
+1. Ingresar a la aplicación (login).
+
+2. Registrar un producto nuevo.
+
+3. Editar o actualizar el inventario por venta.
+
+4. Revisar una notificación de bajo stock y generar un pedido.
+
+5. Consultar los reportes de la aplicación.
+
+6. Realizar operaciones sin conexión y sincronizar después.
+
+### 10. Registro de datos y tratamiento
+
+* Datos recogidos: videos (si aplica), audio, notas del observador, tiempos, errores, respuestas de los cuestionarios.
+
+* Anonimización: asignar códigos (T01, T02...) y no usar nombres reales.
+
+* Almacenamiento: archivos cifrados en carpeta del proyecto; acceso restringido a equipo. Retención por X meses (indicar periodo que determine el equipo).
+
+* Consentimiento: documento que explique propósito, confidencialidad, voluntariedad, y contacto.
+
+### 11. Plan de análisis
+
+* Cuantitativo: calcular tasas de éxito por tarea, tiempos promedio/mediana, número de errores, tasa de sincronización, puntuación SUS y medias de satisfacción. Visualizar en tablas y gráficas (boxplots para tiempos).
+
+* Cualitativo: análisis temático de comentarios y observaciones (agrupados por problema: navegación, terminología, feedback, sincronización).
+
+* Priorizar issues: clasificar problemas por severidad (crítico/alto/medio/bajo) y frecuencia; proponer recomendaciones concretas (UI, textos, flujo, manejo de errores).
+
+* Informe: resumen ejecutivo (máx 1 página), métricas clave, 10 hallazgos principales con evidencia (capturas, citas de usuarios) y recomendaciones de diseño. Incluir un apartado de "Impacto estimado" (cómo la corrección esperada reduce riesgos de desabastecimiento).
+
+### 12. Piloto
+
+Realizar 2 sesiones piloto (internas) antes de ejecutar con usuarios reales para:
+
+* Verificar claridad de tareas.
+
+* Ajustar tiempos estimados y criterios.
 
 ## Pruebas Automáticas de Software
 
