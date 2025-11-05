@@ -141,7 +141,7 @@ Problemas recurrentes
 
 ### 5. Conclusiones y recomendaciones
 
-Aunque los participantes no coincidieron con el público objetivo, las pruebas revelaron problemas de usabilidad generales que igualmente afectarían a tenderos o personal preventista.
+Aunque los participantes no coincidieron con el público objetivo, las pruebas nos ayudaron a identificar algunos puntos de mejora en la usabilidad de la aplicación.
 
 ## Manual de usuario
 Visita la página del [Manual de uso de StockMind](https://github.com/Manco312/StockMind/wiki/Manual-de-Usuario)
