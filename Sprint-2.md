@@ -219,6 +219,23 @@ PE = 216 clientes pagos por mes
 
 ## Protocolo Pruebas de Usabilidad
 
+### 1. Objetivo general
+Evaluar la usabilidad de la aplicación con usuarios reales (dueños de inventario y personal de distribuidora) para verificar que las tareas principales se realizan de forma eficiente, efectiva y satisfactoria.
+
+### 2. Alcance
+
+Se evaluarán las funcionalidades críticas que impactan directamente en la reducción de desabastecimientos y en la facilidad de uso por parte de comerciantes con poca formación técnica:
+
+* Login / registro y acceso a tienda.
+
+* Registrar/editar productos y actualizar inventario (entradas/salidas).
+
+* Visualizar y responder notificaciones de bajo stock.
+
+* Generar y revisar reporte de rotación / ventas recomendadas.
+
+* Crear pedido a distribuidora (preventa) con sugerencia automática.
+
 ## Pruebas Automáticas de Software
 
 | Funcionalidad (H.U)                        | Tipo de prueba           | Justificación                                                                                                                                       |
