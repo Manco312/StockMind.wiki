@@ -45,7 +45,7 @@ El equipo utilizó Git de manera apropiada durante todo el proyecto, siguiendo l
 
 El repositorio está completo y actualizado con todo el código fuente del MVP, configuraciones necesarias, documentación técnica y de usuario, pruebas automatizadas (unitarias, integración y E2E), y scripts de deployment.
 
-## Requisitos Desarrollados en Sprint 3
+### Requisitos Desarrollados en Sprint 3
 
 Durante este sprint se completaron 6 Historias de Usuario (H.U. 8, H.U. 17, H.U. 19, H.U. 20, H.U. 21 y H.U. 22) enfocadas en:
 
@@ -56,6 +56,6 @@ Durante este sprint se completaron 6 Historias de Usuario (H.U. 8, H.U. 17, H.U.
 - Sugerencias generadas por IA basadas en pedidos para anticipar la demanda
 - Visualización del inventario de distribuidora
 
-## Impacto del Sprint 3
+### Impacto del Sprint 3
 
 Este sprint ha fortalecido significativamente las capacidades del sistema StockMind en áreas clave como la implementación de funcionalidades de IA para análisis predictivo, mejoras en la gestión de inventario, optimización logística mediante análisis de datos, sistemas de notificaciones y herramientas de visualización de datos para monitoreo del inventario.
