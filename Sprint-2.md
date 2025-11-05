@@ -310,8 +310,6 @@ Al participante se le entrega únicamente la tarea como objetivo — él debe de
 
 5. Consultar los reportes de la aplicación.
 
-6. Realizar operaciones sin conexión y sincronizar después.
-
 ### 10. Registro de datos y tratamiento
 
 * Datos recogidos: videos (si aplica), audio, notas del observador, tiempos, errores, respuestas de los cuestionarios.
