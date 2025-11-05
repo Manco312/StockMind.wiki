@@ -25,3 +25,6 @@ La aplicación está disponible en el siguiente enlace:
 
 <img width="1155" height="490" alt="image" src="https://github.com/user-attachments/assets/9e750d60-2a1d-44f8-885a-9d63e6fd1004" />
 
+1. A través de GitHub Actions se actualiza la imagen en DockerHub con cada push a la rama main.
+2. Watchtower revisa constantemente si la imagen de DockerHub se actualiza.
+3. Si la imagen de DockerHub se actualiza, Watchtower tumba el contenedor de la aplicación y lo vuelve a montar con la imagen actualizada.
