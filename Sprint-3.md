@@ -23,3 +23,5 @@ La aplicación está disponible en el siguiente enlace:
 
 ### Proceso de despliegue
 
+<img width="1155" height="490" alt="image" src="https://github.com/user-attachments/assets/9e750d60-2a1d-44f8-885a-9d63e6fd1004" />
+
