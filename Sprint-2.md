@@ -231,3 +231,18 @@ PE = 216 clientes pagos por mes
 | H.U 14 – Enviar pedidos a distribuidora    | E2E + Integración         | Se prueba envío de pedido completo y que el backend lo registre correctamente.                                                                    |
 | H.U 15 – Aceptar o rechazar pedidos        | E2E + Integración         | El preventista debe poder cambiar estado y ver actualización inmediata.                                                                            |
 | H.U 16 – Confirmar llegada de envío        | E2E + Unitarias           | El encargado debe confirmar entrega y actualizar inventario; se prueba la función que actualiza el stock.                                         |
+
+La estrategia de testing implementada para StockMind utiliza una combinación de **pruebas unitarias**, **de integración** y **end-to-end (E2E)** para garantizar la calidad y funcionalidad del sistema.
+
+**Frameworks utilizados:**
+
+- **Vitest**: Para pruebas unitarias e integración, proporcionando un entorno rápido y compatible con TypeScript.
+- **Playwright**: Para pruebas E2E que simulan la interacción real del usuario con la aplicación en múltiples navegadores.
+
+**Enfoque de implementación:**
+
+- Las **pruebas unitarias** validan la lógica de negocio y las validaciones de formularios de forma aislada.
+- Las **pruebas de integración** verifican la comunicación correcta entre el frontend y las APIs del backend usando mocks controlados.
+- Las **pruebas E2E** aseguran que los flujos completos funcionen correctamente desde la perspectiva del usuario final.
+
+Cada tipo de prueba fue seleccionado según la naturaleza de cada Historia de Usuario, priorizando la validación de funcionalidades críticas como el manejo de pedidos, gestión de inventario y operaciones CRUD. La estructura modular permite un mantenimiento sencillo y la escalabilidad futura del conjunto de pruebas.
